@@ -1,0 +1,13 @@
+﻿id,actual,predicted,correct
+demo-ham-meeting-1,ham,ham,True
+demo-ham-meeting-2,ham,ham,True
+demo-ham-meeting-3,ham,ham,True
+demo-ham-friends-1,ham,spam,False
+demo-ham-friends-2,ham,ham,True
+demo-ham-friends-3,ham,ham,True
+demo-spam-jobfee-1,spam,spam,True
+demo-spam-jobfee-2,spam,spam,True
+demo-spam-jobfee-3,spam,spam,True
+demo-spam-lottery-1,spam,spam,True
+demo-spam-lottery-2,spam,spam,True
+demo-spam-lottery-3,spam,spam,True

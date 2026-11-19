@@ -1,0 +1,13 @@
+﻿id,text,label,group_id,provenance
+demo-ham-meeting-1,багийн уулзалтаа үдээс хойш хийе.,ham,ham-meeting,synthetic
+demo-ham-meeting-2,маргааш номын санд төслийнхөө талаар ярилцъя.,ham,ham-meeting,synthetic
+demo-ham-meeting-3,хурал хагас цагаар хойшилсон. би очоод мэдэгдье.,ham,ham-meeting,synthetic
+demo-ham-friends-1,sain uu. margaash uulzah uu?,ham,ham-friends,synthetic
+demo-ham-friends-2,хичээл тарсны дараа хамт хоол идье.,ham,ham-friends,synthetic
+demo-ham-friends-3,өчигдөр авсан зургаа надад явуулаарай.,ham,ham-friends,synthetic
+demo-spam-jobfee-1,гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл.,spam,spam-jobfee,synthetic
+demo-spam-jobfee-2,туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл.,spam,spam-jobfee,synthetic
+demo-spam-jobfee-3,онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ.,spam,spam-jobfee,synthetic
+demo-spam-lottery-1,сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар.,spam,spam-lottery,synthetic
+demo-spam-lottery-2,таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай.,spam,spam-lottery,synthetic
+demo-spam-lottery-3,автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав.,spam,spam-lottery,synthetic

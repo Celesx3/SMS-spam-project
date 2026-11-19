@@ -1,0 +1,73 @@
+﻿id,text,label,group_id,provenance
+demo-spam-prize-1,Та шагнал хожлоо. Авахын тулд урьдчилгаа төлбөр шилжүүлээрэй.,spam,spam-prize,synthetic
+demo-spam-prize-2,Tand shagnal irlee. Munguu avah gej burtgeliin huraamj tulnu uu.,spam,spam-prize,synthetic
+demo-spam-prize-3,Таны дугаар азтан боллоо. Шагналын мөнгөө авах холбоосоор бүртгүүл.,spam,spam-prize,synthetic
+demo-spam-loan-1,Барьцаагүй зээл шууд гаргана. Зээлийн эрх нээх хураамж төлөөрэй.,spam,spam-loan,synthetic
+demo-spam-loan-2,Орлого шалгахгүй зээл олгоно. Одоо холбоос дээр хүсэлт илгээ.,spam,spam-loan,synthetic
+demo-spam-loan-3,Зээлийн лимит бэлэн. Баталгаажуулах шимтгэлээ яаралтай шилжүүл.,spam,spam-loan,synthetic
+demo-spam-casino-1,Казинод бүртгүүлээд үнэгүй бонус аваарай. Яг одоо тогло.,spam,spam-casino,synthetic
+demo-spam-casino-2,Бооцооны урамшуулал идэвхтэй. Дансаа цэнэглээд азаа үз.,spam,spam-casino,synthetic
+demo-spam-casino-3,Слот тоглоод өдөр бүр мөнгө хожих боломж. Энд бүртгүүл.,spam,spam-casino,synthetic
+demo-spam-investment-1,Хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. Баталгаатай ашиг.,spam,spam-investment,synthetic
+demo-spam-investment-2,Өдөр бүр өндөр хүү амлаж байна. Одоо мөнгөө манайд байршуул.,spam,spam-investment,synthetic
+demo-spam-investment-3,Эрсдэлгүй хөрөнгө оруулалт зарлалаа. Хугацаа дуусахаас өмнө шилжүүл.,spam,spam-investment,synthetic
+demo-spam-lottery-1,Сугалааны тасалбар үнэгүй. Азтан болохын тулд энд дар.,spam,spam-lottery,synthetic
+demo-spam-lottery-2,Таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай.,spam,spam-lottery,synthetic
+demo-spam-lottery-3,Автомашины сугалаанд шууд оролцоорой. Шанс нэмэх багц худалдаж ав.,spam,spam-lottery,synthetic
+demo-spam-fake_delivery-1,Илгээмж гааль дээр саатсан. Танихгүй холбоосоор төлбөр төлнө үү.,spam,spam-fake_delivery,synthetic
+demo-spam-fake_delivery-2,Танд захиалаагүй бэлэг ирсэн. Хүргэлтийн хураамж урьдчилж шилжүүл.,spam,spam-fake_delivery,synthetic
+demo-spam-fake_delivery-3,Ачааг чөлөөлөхийн тулд картын дугаар болон нууц кодоо илгээнэ үү.,spam,spam-fake_delivery,synthetic
+demo-spam-urgent_account-1,Таны дансыг хаана. Нууц үгээ яаралтай мессежээр илгээнэ үү.,spam,spam-urgent_account,synthetic
+demo-spam-urgent_account-2,Банкны эрх сэргээх холбоос. Картын нууц кодоо баталгаажуул.,spam,spam-urgent_account,synthetic
+demo-spam-urgent_account-3,Дансны хязгаарлалт цуцлахын тулд нэг удаагийн кодоо бидэнд хэл.,spam,spam-urgent_account,synthetic
+demo-spam-jobfee-1,Гэрээсээ ажиллаад өндөр цалин ав. Ажилд орох барьцаа мөнгө төл.,spam,spam-jobfee,synthetic
+demo-spam-jobfee-2,Туршлагагүй хүн яаралтай авна. Бүртгэлийн хураамжаа эхлээд шилжүүл.,spam,spam-jobfee,synthetic
+demo-spam-jobfee-3,Онлайн ажил бэлэн. Даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ.,spam,spam-jobfee,synthetic
+demo-spam-unsolicited_sale-1,Зөвхөн өнөөдөр бүх бараа хямдарлаа. Шууд захиалах холбоос.,spam,spam-unsolicited_sale,synthetic
+demo-spam-unsolicited_sale-2,Танд зориулсан нууц хямдрал. Одоо худалдан авбал бэлэгтэй.,spam,spam-unsolicited_sale,synthetic
+demo-spam-unsolicited_sale-3,Сүүлийн боломж. Гишүүнчлэлийн төлбөр төлөөд онцгой урамшуулал ав.,spam,spam-unsolicited_sale,synthetic
+demo-spam-survey_reward-1,Судалгаа бөглөөд их хэмжээний мөнгө ав. Картын мэдээллээ оруул.,spam,spam-survey_reward,synthetic
+demo-spam-survey_reward-2,Шагналтай санал асуулгад сонгогдлоо. Баталгааны төлбөрөө төл.,spam,spam-survey_reward,synthetic
+demo-spam-survey_reward-3,Хэдхэн асуулт хариулаад утас хож. Урьдчилгаа хураамж шаардлагатай.,spam,spam-survey_reward,synthetic
+demo-spam-crypto-1,Крипто токен үнэгүй тараана. Түрийвчийн сэргээх үгээ илгээ.,spam,spam-crypto,synthetic
+demo-spam-crypto-2,Шинэ койн худалдан аваад баталгаатай ашиг ол. Одоо мөнгө хий.,spam,spam-crypto,synthetic
+demo-spam-crypto-3,Крипто шагнал авахад түрийвч холбож нууц түлхүүрээ баталгаажуул.,spam,spam-crypto,synthetic
+demo-spam-donation_scam-1,Тусламжийн мөнгө авах эрх нээгдлээ. Шимтгэлээ урьдчилж шилжүүл.,spam,spam-donation_scam,synthetic
+demo-spam-donation_scam-2,Танд тэтгэлэг олгосон. Бүртгэл батлахын тулд мөнгө төлнө үү.,spam,spam-donation_scam,synthetic
+demo-spam-donation_scam-3,Олон улсын сангаас бэлэг ирлээ. Шилжүүлгийн зардлыг та даана.,spam,spam-donation_scam,synthetic
+demo-ham-family-1,Орой гэртээ ирэхдээ талх аваарай.,ham,ham-family,synthetic
+demo-ham-family-2,Хоол бэлэн болсон. Хэдэн цагт ирэх вэ?,ham,ham-family,synthetic
+demo-ham-family-3,Өнөөдөр дүүгээ цэцэрлэгээс нь аваад өгөөрэй.,ham,ham-family,synthetic
+demo-ham-school-1,Маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно.,ham,ham-school,synthetic
+demo-ham-school-2,Багш тайлангаа баасан гарагт өгөөрэй гэсэн.,ham,ham-school,synthetic
+demo-ham-school-3,Өнөөдрийн лекцийн тэмдэглэлийг ангийн бүлэгт орууллаа.,ham,ham-school,synthetic
+demo-ham-meeting-1,Багийн уулзалтаа үдээс хойш хийе.,ham,ham-meeting,synthetic
+demo-ham-meeting-2,Маргааш номын санд төслийнхөө талаар ярилцъя.,ham,ham-meeting,synthetic
+demo-ham-meeting-3,Хурал хагас цагаар хойшилсон. Би очоод мэдэгдье.,ham,ham-meeting,synthetic
+demo-ham-delivery-1,Таны захиалсан ном хүргэлтэд гарсан. Очихоосоо өмнө залгана.,ham,ham-delivery,synthetic
+demo-ham-delivery-2,Захиалгын барааг аваад шалгаарай. Төлбөрийг хүлээн авахдаа хийнэ.,ham,ham-delivery,synthetic
+demo-ham-delivery-3,Өчигдөр захиалсан хүнсийг оройн цагаар хүргэж өгнө.,ham,ham-delivery,synthetic
+demo-ham-otp-1,Таны нэвтрэх код 123456. Кодоо бусдад бүү хэлээрэй.,ham,ham-otp,synthetic
+demo-ham-otp-2,Баталгаажуулах дугаар 654321. Та хүсэлт гаргаагүй бол ашиглахгүй орхино уу.,ham,ham-otp,synthetic
+demo-ham-otp-3,Нэг удаагийн код 456789. Банкны ажилтан ч код асуухгүй.,ham,ham-otp,synthetic
+demo-ham-appointment-1,Эмчийн үзлэгийн цаг маргааш өглөө товлогдсон.,ham,ham-appointment,synthetic
+demo-ham-appointment-2,Шүдний эмчийн цагийг өдрийн хоёр цаг болгож өөрчиллөө.,ham,ham-appointment,synthetic
+demo-ham-appointment-3,Үйлчилгээний цагтаа арван минутын өмнө ирээрэй.,ham,ham-appointment,synthetic
+demo-ham-transport-1,Автобусны буудал дээр хүлээж байна. Удах уу?,ham,ham-transport,synthetic
+demo-ham-transport-2,Такси чинь үүдэнд ирсэн байна.,ham,ham-transport,synthetic
+demo-ham-transport-3,Галт тэрэгний тасалбараа цүнхэндээ хийсэн үү?,ham,ham-transport,synthetic
+demo-ham-work-1,Өнөөдрийн ажлын файлыг имэйлээр явууллаа.,ham,ham-work,synthetic
+demo-ham-work-2,Ээлжээ солих хүсэлтийг ахлахдаа хэлээрэй.,ham,ham-work,synthetic
+demo-ham-work-3,Тайлангийн хүснэгтийн сүүлийн мөрийг шалгаад өгнө үү.,ham,ham-work,synthetic
+demo-ham-library-1,Зээлсэн номоо дараагийн долоо хоногт буцаагаарай.,ham,ham-library,synthetic
+demo-ham-library-2,Захиалсан сурах бичиг номын санд ирлээ.,ham,ham-library,synthetic
+demo-ham-library-3,Ном сунгуулах хүсэлтийг номын санч хүлээж авсан.,ham,ham-library,synthetic
+demo-ham-bank_alert-1,Таны картын худалдан авалтын гүйлгээ амжилттай боллоо.,ham,ham-bank_alert,synthetic
+demo-ham-bank_alert-2,Дансанд цалингийн орлого орсон тухай мэдэгдэл.,ham,ham-bank_alert,synthetic
+demo-ham-bank_alert-3,Банкны салбарын цагийн хуваарь баярын өдөр өөрчлөгдөнө.,ham,ham-bank_alert,synthetic
+demo-ham-friends-1,Sain uu. Margaash uulzah uu?,ham,ham-friends,synthetic
+demo-ham-friends-2,Хичээл тарсны дараа хамт хоол идье.,ham,ham-friends,synthetic
+demo-ham-friends-3,Өчигдөр авсан зургаа надад явуулаарай.,ham,ham-friends,synthetic
+demo-ham-class_reminder-1,Програмынхаа кодыг репозиторид оруулахаа мартав.,ham,ham-class_reminder,synthetic
+demo-ham-class_reminder-2,Төслийн саналыг хамт уншаад алдааг нь засъя.,ham,ham-class_reminder,synthetic
+demo-ham-class_reminder-3,Дараагийн семинарт Naive Bayes-ийн томьёог тайлбарлана.,ham,ham-class_reminder,synthetic

@@ -1,0 +1,97 @@
+{
+  "provenance": "synthetic",
+  "seed": 42,
+  "cleaning": {
+    "input_rows": 72,
+    "kept_rows": 72,
+    "empty_removed": 0,
+    "duplicates_removed": 0
+  },
+  "warning": "Зохиомол жишээн дээрх туршилт. Бодит SMS-ийн гүйцэтгэл биш.",
+  "split_counts": {
+    "train": {
+      "ham": 24,
+      "spam": 24
+    },
+    "dev": {
+      "ham": 6,
+      "spam": 6
+    },
+    "test": {
+      "ham": 6,
+      "spam": 6
+    }
+  },
+  "split_unit": "group_id, label stratified; approximate 70/15/15",
+  "dev_candidates": [
+    {
+      "alpha": 0.5,
+      "n": 12,
+      "accuracy": 0.6666666666666666,
+      "precision": 0.625,
+      "recall": 0.8333333333333334,
+      "f1": 0.7142857142857143,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 3,
+        "fn": 1,
+        "tp": 5
+      }
+    },
+    {
+      "alpha": 1.0,
+      "n": 12,
+      "accuracy": 0.6666666666666666,
+      "precision": 0.625,
+      "recall": 0.8333333333333334,
+      "f1": 0.7142857142857143,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 3,
+        "fn": 1,
+        "tp": 5
+      }
+    },
+    {
+      "alpha": 2.0,
+      "n": 12,
+      "accuracy": 0.6666666666666666,
+      "precision": 0.625,
+      "recall": 0.8333333333333334,
+      "f1": 0.7142857142857143,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 3,
+        "fn": 1,
+        "tp": 5
+      }
+    }
+  ],
+  "selected_alpha": 0.5,
+  "test": {
+    "n": 12,
+    "accuracy": 0.9166666666666666,
+    "precision": 0.8571428571428571,
+    "recall": 1.0,
+    "f1": 0.923076923076923,
+    "confusion_matrix": {
+      "tn": 5,
+      "fp": 1,
+      "fn": 0,
+      "tp": 6
+    }
+  },
+  "majority_baseline": {
+    "n": 12,
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "confusion_matrix": {
+      "tn": 6,
+      "fp": 0,
+      "fn": 6,
+      "tp": 0
+    }
+  }
+}

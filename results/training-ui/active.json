@@ -1,0 +1,106 @@
+{
+  "run_id": "20261117T010324Z-28be01",
+  "trained_at": "2026-11-17T01:03:25.051125+00:00",
+  "n": 600,
+  "alpha": 0.5,
+  "evaluation": {
+    "provenance": "synthetic",
+    "seed": 42,
+    "cleaning": {
+      "input_rows": 600,
+      "kept_rows": 600,
+      "empty_removed": 0,
+      "duplicates_removed": 0
+    },
+    "warning": "Зохиомол жишээн дээрх туршилт. Бодит SMS-ийн гүйцэтгэл биш.",
+    "split_counts": {
+      "train": {
+        "ham": 200,
+        "spam": 200
+      },
+      "dev": {
+        "ham": 50,
+        "spam": 50
+      },
+      "test": {
+        "ham": 50,
+        "spam": 50
+      }
+    },
+    "split_unit": "group_id, label stratified; approximate 70/15/15",
+    "dev_candidates": [
+      {
+        "alpha": 0.5,
+        "n": 100,
+        "accuracy": 0.74,
+        "precision": 0.7,
+        "recall": 0.84,
+        "f1": 0.7636363636363636,
+        "confusion_matrix": {
+          "tn": 32,
+          "fp": 18,
+          "fn": 8,
+          "tp": 42
+        }
+      },
+      {
+        "alpha": 1.0,
+        "n": 100,
+        "accuracy": 0.74,
+        "precision": 0.7,
+        "recall": 0.84,
+        "f1": 0.7636363636363636,
+        "confusion_matrix": {
+          "tn": 32,
+          "fp": 18,
+          "fn": 8,
+          "tp": 42
+        }
+      },
+      {
+        "alpha": 2.0,
+        "n": 100,
+        "accuracy": 0.74,
+        "precision": 0.7,
+        "recall": 0.84,
+        "f1": 0.7636363636363636,
+        "confusion_matrix": {
+          "tn": 32,
+          "fp": 18,
+          "fn": 8,
+          "tp": 42
+        }
+      }
+    ],
+    "selected_alpha": 0.5,
+    "test": {
+      "n": 100,
+      "accuracy": 0.91,
+      "precision": 0.847457627118644,
+      "recall": 1.0,
+      "f1": 0.9174311926605504,
+      "confusion_matrix": {
+        "tn": 41,
+        "fp": 9,
+        "fn": 0,
+        "tp": 50
+      }
+    },
+    "majority_baseline": {
+      "n": 100,
+      "accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confusion_matrix": {
+        "tn": 50,
+        "fp": 0,
+        "fn": 50,
+        "tp": 0
+      }
+    }
+  },
+  "provenance": "synthetic",
+  "model_fit": "all saved messages",
+  "dataset_hash": "35313e4e894ceccb20781caa78196cdbc2f09fcc9af1467be6db9ed2ed614a52"
+}

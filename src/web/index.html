@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="mn">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Монгол SMS шүүгч</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><div class="wrap"><p class="eyebrow">CSEX5064 · Naive Bayes</p><h1>Монгол SMS шүүгч</h1><p>Мессежээ шошголоод, сонгосон өгөгдлөөр загвараа сургаарай.</p></div></header>
+<main class="wrap">
+<div id="notice" role="status" aria-live="polite" hidden></div>
+<div class="columns">
+<section class="panel"><h2>1. SMS нэмэх</h2><p class="muted">Зөвхөн ашиглах зөвшөөрөлтэй бодит SMS оруулна. Зохиомол жишээг энэ цуглуулгад нэмэхгүй.</p>
+<form id="message-form">
+<label for="sms">Мессежийн текст</label><textarea id="sms" name="text" rows="5" maxlength="4000" required placeholder="Хувийн мэдээллийг арилгасан SMS-ээ энд оруулна уу"></textarea>
+<fieldset><legend>Ангилал</legend><label class="choice"><input type="radio" name="label" value="spam" required> Спам <span>spam</span></label><label class="choice"><input type="radio" name="label" value="ham" required> Энгийн <span>ham</span></label></fieldset>
+<label for="group">Бүлгийн нэр <span class="muted">(заавал биш)</span></label><input id="group" name="group_id" maxlength="100" placeholder="Жишээ: sale_campaign_01"><p class="hint">Ижил сурталчилгааны төстэй хувилбаруудад ижил нэр өгнө. Хоосон бол тусдаа бүлэг үүсгэнэ.</p>
+<label class="check"><input type="checkbox" name="reviewed" required> Ашиглах зөвшөөрөлтэй. Нэр, хаяг, данс, нууц код зэрэг хувийн мэдээллийг хянаж арилгасан.</label>
+<button type="submit">Мессеж хадгалах</button><p class="hint">Түгээмэл тоо, имэйл, холбоосыг автоматаар масклана. Хүний нэр, хаягийг автоматаар танихгүй.</p>
+</form></section>
+<div>
+<section class="panel"><h2>2. Загвараа сургах</h2><div class="stats"><div><strong id="total">0</strong><span>нийт SMS</span></div><div><strong id="ham-count">0</strong><span>энгийн</span></div><div><strong id="spam-count">0</strong><span>спам</span></div></div>
+<p id="readiness" class="muted"></p><button id="train" disabled>Дахин сургах</button><p id="model-state" class="hint">Загвар хараахан сураагүй.</p><div id="evaluation" hidden><h3>Хуваасан өгөгдлийн туршилт</h3><p id="metrics"></p><p class="hint">Энэ үнэлгээ нь тусдаа train/dev/test туршилтын үр дүн. Интерфэйсийн загвар дараа нь бүх хадгалсан SMS-ээр сурдаг. Хэмжүүр нь тэр загварыг шууд үнэлсэн дүн биш.</p></div>
+</section>
+<section class="panel"><h2>3. SMS шалгах</h2><form id="predict-form"><label for="predict-text">Шалгах текст</label><textarea id="predict-text" name="text" rows="3" maxlength="4000" required></textarea><button id="predict-button" class="secondary" disabled>Ангилах</button></form><p id="prediction" aria-live="polite"></p><p class="hint">Шалгасан текстийг өгөгдөлд автоматаар нэмэхгүй.</p></section>
+</div></div>
+<section class="panel"><div class="section-head"><h2>Сүүлд нэмсэн мессежүүд</h2><button id="refresh" class="plain">Шинэчлэх</button></div><p class="muted">Сүүлийн 30 мессежийг харуулна. Өмнөх мессежүүд CSV файлд хадгалагдана.</p><div class="table-wrap"><table><thead><tr><th>Ангилал</th><th>Цэвэрлэсэн текст</th><th>Бүлэг</th></tr></thead><tbody id="messages"></tbody></table></div></section>
+<footer id="storage">Файлууд энэ компьютерт хадгалагдана.</footer>
+</main></body></html>

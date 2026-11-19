@@ -1,0 +1,101 @@
+﻿id,text,label,group_id,provenance
+training-ham-meeting-01,багийн уулзалтаа үдээс хойш хийе.,ham,ham-meeting,synthetic
+training-ham-meeting-02,сайн байна уу. маргааш номын санд төслийнхөө талаар ярилцъя.,ham,ham-meeting,synthetic
+training-ham-meeting-03,мэдээлэл: хурал хагас цагаар хойшилсон. би очоод мэдэгдье.,ham,ham-meeting,synthetic
+training-ham-meeting-04,"сануулахад, багийн уулзалтаа үдээс хойш хийе.",ham,ham-meeting,synthetic
+training-ham-meeting-05,сайн уу. маргааш номын санд төслийнхөө талаар ярилцъя.,ham,ham-meeting,synthetic
+training-ham-meeting-06,хурал хагас цагаар хойшилсон. би очоод мэдэгдье. дэлгэрэнгүйг шалгана уу.,ham,ham-meeting,synthetic
+training-ham-meeting-07,сайн байна уу. багийн уулзалтаа үдээс хойш хийе. дэлгэрэнгүйг шалгана уу.,ham,ham-meeting,synthetic
+training-ham-meeting-08,мэдээлэл: маргааш номын санд төслийнхөө талаар ярилцъя. дэлгэрэнгүйг шалгана уу.,ham,ham-meeting,synthetic
+training-ham-meeting-09,"сануулахад, хурал хагас цагаар хойшилсон. би очоод мэдэгдье. дэлгэрэнгүйг шалгана уу.",ham,ham-meeting,synthetic
+training-ham-meeting-10,сайн уу. багийн уулзалтаа үдээс хойш хийе. дэлгэрэнгүйг шалгана уу.,ham,ham-meeting,synthetic
+training-ham-meeting-11,маргааш номын санд төслийнхөө талаар ярилцъя. хариу бичээрэй.,ham,ham-meeting,synthetic
+training-ham-meeting-12,сайн байна уу. хурал хагас цагаар хойшилсон. би очоод мэдэгдье. хариу бичээрэй.,ham,ham-meeting,synthetic
+training-ham-meeting-13,мэдээлэл: багийн уулзалтаа үдээс хойш хийе. хариу бичээрэй.,ham,ham-meeting,synthetic
+training-ham-meeting-14,"сануулахад, маргааш номын санд төслийнхөө талаар ярилцъя. хариу бичээрэй.",ham,ham-meeting,synthetic
+training-ham-meeting-15,сайн уу. хурал хагас цагаар хойшилсон. би очоод мэдэгдье. хариу бичээрэй.,ham,ham-meeting,synthetic
+training-ham-meeting-16,багийн уулзалтаа үдээс хойш хийе. энэ тухай мэдэгдэж байна.,ham,ham-meeting,synthetic
+training-ham-meeting-17,сайн байна уу. маргааш номын санд төслийнхөө талаар ярилцъя. энэ тухай мэдэгдэж байна.,ham,ham-meeting,synthetic
+training-ham-meeting-18,мэдээлэл: хурал хагас цагаар хойшилсон. би очоод мэдэгдье. энэ тухай мэдэгдэж байна.,ham,ham-meeting,synthetic
+training-ham-meeting-19,"сануулахад, багийн уулзалтаа үдээс хойш хийе. энэ тухай мэдэгдэж байна.",ham,ham-meeting,synthetic
+training-ham-meeting-20,сайн уу. маргааш номын санд төслийнхөө талаар ярилцъя. энэ тухай мэдэгдэж байна.,ham,ham-meeting,synthetic
+training-ham-meeting-21,хурал хагас цагаар хойшилсон. би очоод мэдэгдье. завтай үедээ уншаарай.,ham,ham-meeting,synthetic
+training-ham-meeting-22,сайн байна уу. багийн уулзалтаа үдээс хойш хийе. завтай үедээ уншаарай.,ham,ham-meeting,synthetic
+training-ham-meeting-23,мэдээлэл: маргааш номын санд төслийнхөө талаар ярилцъя. завтай үедээ уншаарай.,ham,ham-meeting,synthetic
+training-ham-meeting-24,"сануулахад, хурал хагас цагаар хойшилсон. би очоод мэдэгдье. завтай үедээ уншаарай.",ham,ham-meeting,synthetic
+training-ham-meeting-25,сайн уу. багийн уулзалтаа үдээс хойш хийе. завтай үедээ уншаарай.,ham,ham-meeting,synthetic
+training-ham-friends-01,sain uu. margaash uulzah uu?,ham,ham-friends,synthetic
+training-ham-friends-02,сайн байна уу. хичээл тарсны дараа хамт хоол идье.,ham,ham-friends,synthetic
+training-ham-friends-03,мэдээлэл: өчигдөр авсан зургаа надад явуулаарай.,ham,ham-friends,synthetic
+training-ham-friends-04,"сануулахад, sain uu. margaash uulzah uu?",ham,ham-friends,synthetic
+training-ham-friends-05,сайн уу. хичээл тарсны дараа хамт хоол идье.,ham,ham-friends,synthetic
+training-ham-friends-06,өчигдөр авсан зургаа надад явуулаарай. дэлгэрэнгүйг шалгана уу.,ham,ham-friends,synthetic
+training-ham-friends-07,сайн байна уу. sain uu. margaash uulzah uu? дэлгэрэнгүйг шалгана уу.,ham,ham-friends,synthetic
+training-ham-friends-08,мэдээлэл: хичээл тарсны дараа хамт хоол идье. дэлгэрэнгүйг шалгана уу.,ham,ham-friends,synthetic
+training-ham-friends-09,"сануулахад, өчигдөр авсан зургаа надад явуулаарай. дэлгэрэнгүйг шалгана уу.",ham,ham-friends,synthetic
+training-ham-friends-10,сайн уу. sain uu. margaash uulzah uu? дэлгэрэнгүйг шалгана уу.,ham,ham-friends,synthetic
+training-ham-friends-11,хичээл тарсны дараа хамт хоол идье. хариу бичээрэй.,ham,ham-friends,synthetic
+training-ham-friends-12,сайн байна уу. өчигдөр авсан зургаа надад явуулаарай. хариу бичээрэй.,ham,ham-friends,synthetic
+training-ham-friends-13,мэдээлэл: sain uu. margaash uulzah uu? хариу бичээрэй.,ham,ham-friends,synthetic
+training-ham-friends-14,"сануулахад, хичээл тарсны дараа хамт хоол идье. хариу бичээрэй.",ham,ham-friends,synthetic
+training-ham-friends-15,сайн уу. өчигдөр авсан зургаа надад явуулаарай. хариу бичээрэй.,ham,ham-friends,synthetic
+training-ham-friends-16,sain uu. margaash uulzah uu? энэ тухай мэдэгдэж байна.,ham,ham-friends,synthetic
+training-ham-friends-17,сайн байна уу. хичээл тарсны дараа хамт хоол идье. энэ тухай мэдэгдэж байна.,ham,ham-friends,synthetic
+training-ham-friends-18,мэдээлэл: өчигдөр авсан зургаа надад явуулаарай. энэ тухай мэдэгдэж байна.,ham,ham-friends,synthetic
+training-ham-friends-19,"сануулахад, sain uu. margaash uulzah uu? энэ тухай мэдэгдэж байна.",ham,ham-friends,synthetic
+training-ham-friends-20,сайн уу. хичээл тарсны дараа хамт хоол идье. энэ тухай мэдэгдэж байна.,ham,ham-friends,synthetic
+training-ham-friends-21,өчигдөр авсан зургаа надад явуулаарай. завтай үедээ уншаарай.,ham,ham-friends,synthetic
+training-ham-friends-22,сайн байна уу. sain uu. margaash uulzah uu? завтай үедээ уншаарай.,ham,ham-friends,synthetic
+training-ham-friends-23,мэдээлэл: хичээл тарсны дараа хамт хоол идье. завтай үедээ уншаарай.,ham,ham-friends,synthetic
+training-ham-friends-24,"сануулахад, өчигдөр авсан зургаа надад явуулаарай. завтай үедээ уншаарай.",ham,ham-friends,synthetic
+training-ham-friends-25,сайн уу. sain uu. margaash uulzah uu? завтай үедээ уншаарай.,ham,ham-friends,synthetic
+training-spam-jobfee-01,гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл.,spam,spam-jobfee,synthetic
+training-spam-jobfee-02,сайн байна уу. туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл.,spam,spam-jobfee,synthetic
+training-spam-jobfee-03,мэдээлэл: онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ.,spam,spam-jobfee,synthetic
+training-spam-jobfee-04,"сануулахад, гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл.",spam,spam-jobfee,synthetic
+training-spam-jobfee-05,сайн уу. туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл.,spam,spam-jobfee,synthetic
+training-spam-jobfee-06,онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. дэлгэрэнгүйг шалгана уу.,spam,spam-jobfee,synthetic
+training-spam-jobfee-07,сайн байна уу. гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. дэлгэрэнгүйг шалгана уу.,spam,spam-jobfee,synthetic
+training-spam-jobfee-08,мэдээлэл: туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-jobfee,synthetic
+training-spam-jobfee-09,"сануулахад, онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. дэлгэрэнгүйг шалгана уу.",spam,spam-jobfee,synthetic
+training-spam-jobfee-10,сайн уу. гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. дэлгэрэнгүйг шалгана уу.,spam,spam-jobfee,synthetic
+training-spam-jobfee-11,туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. хариу бичээрэй.,spam,spam-jobfee,synthetic
+training-spam-jobfee-12,сайн байна уу. онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. хариу бичээрэй.,spam,spam-jobfee,synthetic
+training-spam-jobfee-13,мэдээлэл: гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. хариу бичээрэй.,spam,spam-jobfee,synthetic
+training-spam-jobfee-14,"сануулахад, туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. хариу бичээрэй.",spam,spam-jobfee,synthetic
+training-spam-jobfee-15,сайн уу. онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. хариу бичээрэй.,spam,spam-jobfee,synthetic
+training-spam-jobfee-16,гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. энэ тухай мэдэгдэж байна.,spam,spam-jobfee,synthetic
+training-spam-jobfee-17,сайн байна уу. туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-jobfee,synthetic
+training-spam-jobfee-18,мэдээлэл: онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. энэ тухай мэдэгдэж байна.,spam,spam-jobfee,synthetic
+training-spam-jobfee-19,"сануулахад, гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. энэ тухай мэдэгдэж байна.",spam,spam-jobfee,synthetic
+training-spam-jobfee-20,сайн уу. туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-jobfee,synthetic
+training-spam-jobfee-21,онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. завтай үедээ уншаарай.,spam,spam-jobfee,synthetic
+training-spam-jobfee-22,сайн байна уу. гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. завтай үедээ уншаарай.,spam,spam-jobfee,synthetic
+training-spam-jobfee-23,мэдээлэл: туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. завтай үедээ уншаарай.,spam,spam-jobfee,synthetic
+training-spam-jobfee-24,"сануулахад, онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. завтай үедээ уншаарай.",spam,spam-jobfee,synthetic
+training-spam-jobfee-25,сайн уу. гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. завтай үедээ уншаарай.,spam,spam-jobfee,synthetic
+training-spam-lottery-01,сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар.,spam,spam-lottery,synthetic
+training-spam-lottery-02,сайн байна уу. таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай.,spam,spam-lottery,synthetic
+training-spam-lottery-03,мэдээлэл: автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав.,spam,spam-lottery,synthetic
+training-spam-lottery-04,"сануулахад, сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар.",spam,spam-lottery,synthetic
+training-spam-lottery-05,сайн уу. таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай.,spam,spam-lottery,synthetic
+training-spam-lottery-06,автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. дэлгэрэнгүйг шалгана уу.,spam,spam-lottery,synthetic
+training-spam-lottery-07,сайн байна уу. сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. дэлгэрэнгүйг шалгана уу.,spam,spam-lottery,synthetic
+training-spam-lottery-08,мэдээлэл: таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. дэлгэрэнгүйг шалгана уу.,spam,spam-lottery,synthetic
+training-spam-lottery-09,"сануулахад, автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. дэлгэрэнгүйг шалгана уу.",spam,spam-lottery,synthetic
+training-spam-lottery-10,сайн уу. сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. дэлгэрэнгүйг шалгана уу.,spam,spam-lottery,synthetic
+training-spam-lottery-11,таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. хариу бичээрэй.,spam,spam-lottery,synthetic
+training-spam-lottery-12,сайн байна уу. автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. хариу бичээрэй.,spam,spam-lottery,synthetic
+training-spam-lottery-13,мэдээлэл: сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. хариу бичээрэй.,spam,spam-lottery,synthetic
+training-spam-lottery-14,"сануулахад, таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. хариу бичээрэй.",spam,spam-lottery,synthetic
+training-spam-lottery-15,сайн уу. автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. хариу бичээрэй.,spam,spam-lottery,synthetic
+training-spam-lottery-16,сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. энэ тухай мэдэгдэж байна.,spam,spam-lottery,synthetic
+training-spam-lottery-17,сайн байна уу. таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. энэ тухай мэдэгдэж байна.,spam,spam-lottery,synthetic
+training-spam-lottery-18,мэдээлэл: автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. энэ тухай мэдэгдэж байна.,spam,spam-lottery,synthetic
+training-spam-lottery-19,"сануулахад, сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. энэ тухай мэдэгдэж байна.",spam,spam-lottery,synthetic
+training-spam-lottery-20,сайн уу. таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. энэ тухай мэдэгдэж байна.,spam,spam-lottery,synthetic
+training-spam-lottery-21,автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. завтай үедээ уншаарай.,spam,spam-lottery,synthetic
+training-spam-lottery-22,сайн байна уу. сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. завтай үедээ уншаарай.,spam,spam-lottery,synthetic
+training-spam-lottery-23,мэдээлэл: таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. завтай үедээ уншаарай.,spam,spam-lottery,synthetic
+training-spam-lottery-24,"сануулахад, автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. завтай үедээ уншаарай.",spam,spam-lottery,synthetic
+training-spam-lottery-25,сайн уу. сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. завтай үедээ уншаарай.,spam,spam-lottery,synthetic

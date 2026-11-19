@@ -1,0 +1,101 @@
+﻿id,text,label,group_id,provenance
+training-ham-class_reminder-01,програмынхаа кодыг репозиторид оруулахаа мартав.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-02,сайн байна уу. төслийн саналыг хамт уншаад алдааг нь засъя.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-03,мэдээлэл: дараагийн семинарт naive bayes-ийн томьёог тайлбарлана.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-04,"сануулахад, програмынхаа кодыг репозиторид оруулахаа мартав.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-05,сайн уу. төслийн саналыг хамт уншаад алдааг нь засъя.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-06,дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. дэлгэрэнгүйг шалгана уу.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-07,сайн байна уу. програмынхаа кодыг репозиторид оруулахаа мартав. дэлгэрэнгүйг шалгана уу.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-08,мэдээлэл: төслийн саналыг хамт уншаад алдааг нь засъя. дэлгэрэнгүйг шалгана уу.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-09,"сануулахад, дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. дэлгэрэнгүйг шалгана уу.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-10,сайн уу. програмынхаа кодыг репозиторид оруулахаа мартав. дэлгэрэнгүйг шалгана уу.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-11,төслийн саналыг хамт уншаад алдааг нь засъя. хариу бичээрэй.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-12,сайн байна уу. дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. хариу бичээрэй.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-13,мэдээлэл: програмынхаа кодыг репозиторид оруулахаа мартав. хариу бичээрэй.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-14,"сануулахад, төслийн саналыг хамт уншаад алдааг нь засъя. хариу бичээрэй.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-15,сайн уу. дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. хариу бичээрэй.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-16,програмынхаа кодыг репозиторид оруулахаа мартав. энэ тухай мэдэгдэж байна.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-17,сайн байна уу. төслийн саналыг хамт уншаад алдааг нь засъя. энэ тухай мэдэгдэж байна.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-18,мэдээлэл: дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. энэ тухай мэдэгдэж байна.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-19,"сануулахад, програмынхаа кодыг репозиторид оруулахаа мартав. энэ тухай мэдэгдэж байна.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-20,сайн уу. төслийн саналыг хамт уншаад алдааг нь засъя. энэ тухай мэдэгдэж байна.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-21,дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. завтай үедээ уншаарай.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-22,сайн байна уу. програмынхаа кодыг репозиторид оруулахаа мартав. завтай үедээ уншаарай.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-23,мэдээлэл: төслийн саналыг хамт уншаад алдааг нь засъя. завтай үедээ уншаарай.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-24,"сануулахад, дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. завтай үедээ уншаарай.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-25,сайн уу. програмынхаа кодыг репозиторид оруулахаа мартав. завтай үедээ уншаарай.,ham,ham-class_reminder,synthetic
+training-ham-otp-01,таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй.,ham,ham-otp,synthetic
+training-ham-otp-02,сайн байна уу. баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу.,ham,ham-otp,synthetic
+training-ham-otp-03,мэдээлэл: нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй.,ham,ham-otp,synthetic
+training-ham-otp-04,"сануулахад, таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй.",ham,ham-otp,synthetic
+training-ham-otp-05,сайн уу. баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу.,ham,ham-otp,synthetic
+training-ham-otp-06,нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. дэлгэрэнгүйг шалгана уу.,ham,ham-otp,synthetic
+training-ham-otp-07,сайн байна уу. таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. дэлгэрэнгүйг шалгана уу.,ham,ham-otp,synthetic
+training-ham-otp-08,мэдээлэл: баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. дэлгэрэнгүйг шалгана уу.,ham,ham-otp,synthetic
+training-ham-otp-09,"сануулахад, нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. дэлгэрэнгүйг шалгана уу.",ham,ham-otp,synthetic
+training-ham-otp-10,сайн уу. таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. дэлгэрэнгүйг шалгана уу.,ham,ham-otp,synthetic
+training-ham-otp-11,баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. хариу бичээрэй.,ham,ham-otp,synthetic
+training-ham-otp-12,сайн байна уу. нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. хариу бичээрэй.,ham,ham-otp,synthetic
+training-ham-otp-13,мэдээлэл: таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. хариу бичээрэй.,ham,ham-otp,synthetic
+training-ham-otp-14,"сануулахад, баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. хариу бичээрэй.",ham,ham-otp,synthetic
+training-ham-otp-15,сайн уу. нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. хариу бичээрэй.,ham,ham-otp,synthetic
+training-ham-otp-16,таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. энэ тухай мэдэгдэж байна.,ham,ham-otp,synthetic
+training-ham-otp-17,сайн байна уу. баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. энэ тухай мэдэгдэж байна.,ham,ham-otp,synthetic
+training-ham-otp-18,мэдээлэл: нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. энэ тухай мэдэгдэж байна.,ham,ham-otp,synthetic
+training-ham-otp-19,"сануулахад, таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. энэ тухай мэдэгдэж байна.",ham,ham-otp,synthetic
+training-ham-otp-20,сайн уу. баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. энэ тухай мэдэгдэж байна.,ham,ham-otp,synthetic
+training-ham-otp-21,нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. завтай үедээ уншаарай.,ham,ham-otp,synthetic
+training-ham-otp-22,сайн байна уу. таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. завтай үедээ уншаарай.,ham,ham-otp,synthetic
+training-ham-otp-23,мэдээлэл: баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. завтай үедээ уншаарай.,ham,ham-otp,synthetic
+training-ham-otp-24,"сануулахад, нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. завтай үедээ уншаарай.",ham,ham-otp,synthetic
+training-ham-otp-25,сайн уу. таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. завтай үедээ уншаарай.,ham,ham-otp,synthetic
+training-spam-donation_scam-01,тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-02,сайн байна уу. танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-03,мэдээлэл: олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-04,"сануулахад, тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-05,сайн уу. танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-06,олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. дэлгэрэнгүйг шалгана уу.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-07,сайн байна уу. тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-08,мэдээлэл: танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. дэлгэрэнгүйг шалгана уу.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-09,"сануулахад, олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. дэлгэрэнгүйг шалгана уу.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-10,сайн уу. тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-11,танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. хариу бичээрэй.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-12,сайн байна уу. олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. хариу бичээрэй.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-13,мэдээлэл: тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. хариу бичээрэй.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-14,"сануулахад, танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. хариу бичээрэй.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-15,сайн уу. олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. хариу бичээрэй.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-16,тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-17,сайн байна уу. танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. энэ тухай мэдэгдэж байна.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-18,мэдээлэл: олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. энэ тухай мэдэгдэж байна.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-19,"сануулахад, тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. энэ тухай мэдэгдэж байна.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-20,сайн уу. танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. энэ тухай мэдэгдэж байна.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-21,олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. завтай үедээ уншаарай.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-22,сайн байна уу. тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. завтай үедээ уншаарай.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-23,мэдээлэл: танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. завтай үедээ уншаарай.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-24,"сануулахад, олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. завтай үедээ уншаарай.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-25,сайн уу. тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. завтай үедээ уншаарай.,spam,spam-donation_scam,synthetic
+training-spam-survey_reward-01,судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-02,сайн байна уу. шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-03,мэдээлэл: хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-04,"сануулахад, судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-05,сайн уу. шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-06,хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. дэлгэрэнгүйг шалгана уу.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-07,сайн байна уу. судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. дэлгэрэнгүйг шалгана уу.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-08,мэдээлэл: шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. дэлгэрэнгүйг шалгана уу.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-09,"сануулахад, хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. дэлгэрэнгүйг шалгана уу.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-10,сайн уу. судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. дэлгэрэнгүйг шалгана уу.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-11,шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. хариу бичээрэй.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-12,сайн байна уу. хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. хариу бичээрэй.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-13,мэдээлэл: судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. хариу бичээрэй.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-14,"сануулахад, шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. хариу бичээрэй.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-15,сайн уу. хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. хариу бичээрэй.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-16,судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. энэ тухай мэдэгдэж байна.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-17,сайн байна уу. шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. энэ тухай мэдэгдэж байна.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-18,мэдээлэл: хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. энэ тухай мэдэгдэж байна.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-19,"сануулахад, судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. энэ тухай мэдэгдэж байна.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-20,сайн уу. шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. энэ тухай мэдэгдэж байна.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-21,хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. завтай үедээ уншаарай.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-22,сайн байна уу. судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. завтай үедээ уншаарай.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-23,мэдээлэл: шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. завтай үедээ уншаарай.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-24,"сануулахад, хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. завтай үедээ уншаарай.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-25,сайн уу. судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. завтай үедээ уншаарай.,spam,spam-survey_reward,synthetic

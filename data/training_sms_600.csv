@@ -1,0 +1,601 @@
+﻿id,text,label,group_id,provenance
+training-ham-appointment-01,эмчийн үзлэгийн цаг маргааш өглөө товлогдсон.,ham,ham-appointment,synthetic
+training-ham-appointment-02,сайн байна уу. шүдний эмчийн цагийг өдрийн хоёр цаг болгож өөрчиллөө.,ham,ham-appointment,synthetic
+training-ham-appointment-03,мэдээлэл: үйлчилгээний цагтаа арван минутын өмнө ирээрэй.,ham,ham-appointment,synthetic
+training-ham-appointment-04,"сануулахад, эмчийн үзлэгийн цаг маргааш өглөө товлогдсон.",ham,ham-appointment,synthetic
+training-ham-appointment-05,сайн уу. шүдний эмчийн цагийг өдрийн хоёр цаг болгож өөрчиллөө.,ham,ham-appointment,synthetic
+training-ham-appointment-06,үйлчилгээний цагтаа арван минутын өмнө ирээрэй. дэлгэрэнгүйг шалгана уу.,ham,ham-appointment,synthetic
+training-ham-appointment-07,сайн байна уу. эмчийн үзлэгийн цаг маргааш өглөө товлогдсон. дэлгэрэнгүйг шалгана уу.,ham,ham-appointment,synthetic
+training-ham-appointment-08,мэдээлэл: шүдний эмчийн цагийг өдрийн хоёр цаг болгож өөрчиллөө. дэлгэрэнгүйг шалгана уу.,ham,ham-appointment,synthetic
+training-ham-appointment-09,"сануулахад, үйлчилгээний цагтаа арван минутын өмнө ирээрэй. дэлгэрэнгүйг шалгана уу.",ham,ham-appointment,synthetic
+training-ham-appointment-10,сайн уу. эмчийн үзлэгийн цаг маргааш өглөө товлогдсон. дэлгэрэнгүйг шалгана уу.,ham,ham-appointment,synthetic
+training-ham-appointment-11,шүдний эмчийн цагийг өдрийн хоёр цаг болгож өөрчиллөө. хариу бичээрэй.,ham,ham-appointment,synthetic
+training-ham-appointment-12,сайн байна уу. үйлчилгээний цагтаа арван минутын өмнө ирээрэй. хариу бичээрэй.,ham,ham-appointment,synthetic
+training-ham-appointment-13,мэдээлэл: эмчийн үзлэгийн цаг маргааш өглөө товлогдсон. хариу бичээрэй.,ham,ham-appointment,synthetic
+training-ham-appointment-14,"сануулахад, шүдний эмчийн цагийг өдрийн хоёр цаг болгож өөрчиллөө. хариу бичээрэй.",ham,ham-appointment,synthetic
+training-ham-appointment-15,сайн уу. үйлчилгээний цагтаа арван минутын өмнө ирээрэй. хариу бичээрэй.,ham,ham-appointment,synthetic
+training-ham-appointment-16,эмчийн үзлэгийн цаг маргааш өглөө товлогдсон. энэ тухай мэдэгдэж байна.,ham,ham-appointment,synthetic
+training-ham-appointment-17,сайн байна уу. шүдний эмчийн цагийг өдрийн хоёр цаг болгож өөрчиллөө. энэ тухай мэдэгдэж байна.,ham,ham-appointment,synthetic
+training-ham-appointment-18,мэдээлэл: үйлчилгээний цагтаа арван минутын өмнө ирээрэй. энэ тухай мэдэгдэж байна.,ham,ham-appointment,synthetic
+training-ham-appointment-19,"сануулахад, эмчийн үзлэгийн цаг маргааш өглөө товлогдсон. энэ тухай мэдэгдэж байна.",ham,ham-appointment,synthetic
+training-ham-appointment-20,сайн уу. шүдний эмчийн цагийг өдрийн хоёр цаг болгож өөрчиллөө. энэ тухай мэдэгдэж байна.,ham,ham-appointment,synthetic
+training-ham-appointment-21,үйлчилгээний цагтаа арван минутын өмнө ирээрэй. завтай үедээ уншаарай.,ham,ham-appointment,synthetic
+training-ham-appointment-22,сайн байна уу. эмчийн үзлэгийн цаг маргааш өглөө товлогдсон. завтай үедээ уншаарай.,ham,ham-appointment,synthetic
+training-ham-appointment-23,мэдээлэл: шүдний эмчийн цагийг өдрийн хоёр цаг болгож өөрчиллөө. завтай үедээ уншаарай.,ham,ham-appointment,synthetic
+training-ham-appointment-24,"сануулахад, үйлчилгээний цагтаа арван минутын өмнө ирээрэй. завтай үедээ уншаарай.",ham,ham-appointment,synthetic
+training-ham-appointment-25,сайн уу. эмчийн үзлэгийн цаг маргааш өглөө товлогдсон. завтай үедээ уншаарай.,ham,ham-appointment,synthetic
+training-ham-bank_alert-01,таны картын худалдан авалтын гүйлгээ амжилттай боллоо.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-02,сайн байна уу. дансанд цалингийн орлого орсон тухай мэдэгдэл.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-03,мэдээлэл: банкны салбарын цагийн хуваарь баярын өдөр өөрчлөгдөнө.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-04,"сануулахад, таны картын худалдан авалтын гүйлгээ амжилттай боллоо.",ham,ham-bank_alert,synthetic
+training-ham-bank_alert-05,сайн уу. дансанд цалингийн орлого орсон тухай мэдэгдэл.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-06,банкны салбарын цагийн хуваарь баярын өдөр өөрчлөгдөнө. дэлгэрэнгүйг шалгана уу.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-07,сайн байна уу. таны картын худалдан авалтын гүйлгээ амжилттай боллоо. дэлгэрэнгүйг шалгана уу.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-08,мэдээлэл: дансанд цалингийн орлого орсон тухай мэдэгдэл. дэлгэрэнгүйг шалгана уу.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-09,"сануулахад, банкны салбарын цагийн хуваарь баярын өдөр өөрчлөгдөнө. дэлгэрэнгүйг шалгана уу.",ham,ham-bank_alert,synthetic
+training-ham-bank_alert-10,сайн уу. таны картын худалдан авалтын гүйлгээ амжилттай боллоо. дэлгэрэнгүйг шалгана уу.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-11,дансанд цалингийн орлого орсон тухай мэдэгдэл. хариу бичээрэй.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-12,сайн байна уу. банкны салбарын цагийн хуваарь баярын өдөр өөрчлөгдөнө. хариу бичээрэй.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-13,мэдээлэл: таны картын худалдан авалтын гүйлгээ амжилттай боллоо. хариу бичээрэй.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-14,"сануулахад, дансанд цалингийн орлого орсон тухай мэдэгдэл. хариу бичээрэй.",ham,ham-bank_alert,synthetic
+training-ham-bank_alert-15,сайн уу. банкны салбарын цагийн хуваарь баярын өдөр өөрчлөгдөнө. хариу бичээрэй.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-16,таны картын худалдан авалтын гүйлгээ амжилттай боллоо. энэ тухай мэдэгдэж байна.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-17,сайн байна уу. дансанд цалингийн орлого орсон тухай мэдэгдэл. энэ тухай мэдэгдэж байна.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-18,мэдээлэл: банкны салбарын цагийн хуваарь баярын өдөр өөрчлөгдөнө. энэ тухай мэдэгдэж байна.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-19,"сануулахад, таны картын худалдан авалтын гүйлгээ амжилттай боллоо. энэ тухай мэдэгдэж байна.",ham,ham-bank_alert,synthetic
+training-ham-bank_alert-20,сайн уу. дансанд цалингийн орлого орсон тухай мэдэгдэл. энэ тухай мэдэгдэж байна.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-21,банкны салбарын цагийн хуваарь баярын өдөр өөрчлөгдөнө. завтай үедээ уншаарай.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-22,сайн байна уу. таны картын худалдан авалтын гүйлгээ амжилттай боллоо. завтай үедээ уншаарай.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-23,мэдээлэл: дансанд цалингийн орлого орсон тухай мэдэгдэл. завтай үедээ уншаарай.,ham,ham-bank_alert,synthetic
+training-ham-bank_alert-24,"сануулахад, банкны салбарын цагийн хуваарь баярын өдөр өөрчлөгдөнө. завтай үедээ уншаарай.",ham,ham-bank_alert,synthetic
+training-ham-bank_alert-25,сайн уу. таны картын худалдан авалтын гүйлгээ амжилттай боллоо. завтай үедээ уншаарай.,ham,ham-bank_alert,synthetic
+training-ham-class_reminder-01,програмынхаа кодыг репозиторид оруулахаа мартав.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-02,сайн байна уу. төслийн саналыг хамт уншаад алдааг нь засъя.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-03,мэдээлэл: дараагийн семинарт naive bayes-ийн томьёог тайлбарлана.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-04,"сануулахад, програмынхаа кодыг репозиторид оруулахаа мартав.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-05,сайн уу. төслийн саналыг хамт уншаад алдааг нь засъя.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-06,дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. дэлгэрэнгүйг шалгана уу.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-07,сайн байна уу. програмынхаа кодыг репозиторид оруулахаа мартав. дэлгэрэнгүйг шалгана уу.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-08,мэдээлэл: төслийн саналыг хамт уншаад алдааг нь засъя. дэлгэрэнгүйг шалгана уу.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-09,"сануулахад, дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. дэлгэрэнгүйг шалгана уу.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-10,сайн уу. програмынхаа кодыг репозиторид оруулахаа мартав. дэлгэрэнгүйг шалгана уу.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-11,төслийн саналыг хамт уншаад алдааг нь засъя. хариу бичээрэй.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-12,сайн байна уу. дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. хариу бичээрэй.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-13,мэдээлэл: програмынхаа кодыг репозиторид оруулахаа мартав. хариу бичээрэй.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-14,"сануулахад, төслийн саналыг хамт уншаад алдааг нь засъя. хариу бичээрэй.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-15,сайн уу. дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. хариу бичээрэй.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-16,програмынхаа кодыг репозиторид оруулахаа мартав. энэ тухай мэдэгдэж байна.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-17,сайн байна уу. төслийн саналыг хамт уншаад алдааг нь засъя. энэ тухай мэдэгдэж байна.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-18,мэдээлэл: дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. энэ тухай мэдэгдэж байна.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-19,"сануулахад, програмынхаа кодыг репозиторид оруулахаа мартав. энэ тухай мэдэгдэж байна.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-20,сайн уу. төслийн саналыг хамт уншаад алдааг нь засъя. энэ тухай мэдэгдэж байна.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-21,дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. завтай үедээ уншаарай.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-22,сайн байна уу. програмынхаа кодыг репозиторид оруулахаа мартав. завтай үедээ уншаарай.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-23,мэдээлэл: төслийн саналыг хамт уншаад алдааг нь засъя. завтай үедээ уншаарай.,ham,ham-class_reminder,synthetic
+training-ham-class_reminder-24,"сануулахад, дараагийн семинарт naive bayes-ийн томьёог тайлбарлана. завтай үедээ уншаарай.",ham,ham-class_reminder,synthetic
+training-ham-class_reminder-25,сайн уу. програмынхаа кодыг репозиторид оруулахаа мартав. завтай үедээ уншаарай.,ham,ham-class_reminder,synthetic
+training-ham-delivery-01,таны захиалсан ном хүргэлтэд гарсан. очихоосоо өмнө залгана.,ham,ham-delivery,synthetic
+training-ham-delivery-02,сайн байна уу. захиалгын барааг аваад шалгаарай. төлбөрийг хүлээн авахдаа хийнэ.,ham,ham-delivery,synthetic
+training-ham-delivery-03,мэдээлэл: өчигдөр захиалсан хүнсийг оройн цагаар хүргэж өгнө.,ham,ham-delivery,synthetic
+training-ham-delivery-04,"сануулахад, таны захиалсан ном хүргэлтэд гарсан. очихоосоо өмнө залгана.",ham,ham-delivery,synthetic
+training-ham-delivery-05,сайн уу. захиалгын барааг аваад шалгаарай. төлбөрийг хүлээн авахдаа хийнэ.,ham,ham-delivery,synthetic
+training-ham-delivery-06,өчигдөр захиалсан хүнсийг оройн цагаар хүргэж өгнө. дэлгэрэнгүйг шалгана уу.,ham,ham-delivery,synthetic
+training-ham-delivery-07,сайн байна уу. таны захиалсан ном хүргэлтэд гарсан. очихоосоо өмнө залгана. дэлгэрэнгүйг шалгана уу.,ham,ham-delivery,synthetic
+training-ham-delivery-08,мэдээлэл: захиалгын барааг аваад шалгаарай. төлбөрийг хүлээн авахдаа хийнэ. дэлгэрэнгүйг шалгана уу.,ham,ham-delivery,synthetic
+training-ham-delivery-09,"сануулахад, өчигдөр захиалсан хүнсийг оройн цагаар хүргэж өгнө. дэлгэрэнгүйг шалгана уу.",ham,ham-delivery,synthetic
+training-ham-delivery-10,сайн уу. таны захиалсан ном хүргэлтэд гарсан. очихоосоо өмнө залгана. дэлгэрэнгүйг шалгана уу.,ham,ham-delivery,synthetic
+training-ham-delivery-11,захиалгын барааг аваад шалгаарай. төлбөрийг хүлээн авахдаа хийнэ. хариу бичээрэй.,ham,ham-delivery,synthetic
+training-ham-delivery-12,сайн байна уу. өчигдөр захиалсан хүнсийг оройн цагаар хүргэж өгнө. хариу бичээрэй.,ham,ham-delivery,synthetic
+training-ham-delivery-13,мэдээлэл: таны захиалсан ном хүргэлтэд гарсан. очихоосоо өмнө залгана. хариу бичээрэй.,ham,ham-delivery,synthetic
+training-ham-delivery-14,"сануулахад, захиалгын барааг аваад шалгаарай. төлбөрийг хүлээн авахдаа хийнэ. хариу бичээрэй.",ham,ham-delivery,synthetic
+training-ham-delivery-15,сайн уу. өчигдөр захиалсан хүнсийг оройн цагаар хүргэж өгнө. хариу бичээрэй.,ham,ham-delivery,synthetic
+training-ham-delivery-16,таны захиалсан ном хүргэлтэд гарсан. очихоосоо өмнө залгана. энэ тухай мэдэгдэж байна.,ham,ham-delivery,synthetic
+training-ham-delivery-17,сайн байна уу. захиалгын барааг аваад шалгаарай. төлбөрийг хүлээн авахдаа хийнэ. энэ тухай мэдэгдэж байна.,ham,ham-delivery,synthetic
+training-ham-delivery-18,мэдээлэл: өчигдөр захиалсан хүнсийг оройн цагаар хүргэж өгнө. энэ тухай мэдэгдэж байна.,ham,ham-delivery,synthetic
+training-ham-delivery-19,"сануулахад, таны захиалсан ном хүргэлтэд гарсан. очихоосоо өмнө залгана. энэ тухай мэдэгдэж байна.",ham,ham-delivery,synthetic
+training-ham-delivery-20,сайн уу. захиалгын барааг аваад шалгаарай. төлбөрийг хүлээн авахдаа хийнэ. энэ тухай мэдэгдэж байна.,ham,ham-delivery,synthetic
+training-ham-delivery-21,өчигдөр захиалсан хүнсийг оройн цагаар хүргэж өгнө. завтай үедээ уншаарай.,ham,ham-delivery,synthetic
+training-ham-delivery-22,сайн байна уу. таны захиалсан ном хүргэлтэд гарсан. очихоосоо өмнө залгана. завтай үедээ уншаарай.,ham,ham-delivery,synthetic
+training-ham-delivery-23,мэдээлэл: захиалгын барааг аваад шалгаарай. төлбөрийг хүлээн авахдаа хийнэ. завтай үедээ уншаарай.,ham,ham-delivery,synthetic
+training-ham-delivery-24,"сануулахад, өчигдөр захиалсан хүнсийг оройн цагаар хүргэж өгнө. завтай үедээ уншаарай.",ham,ham-delivery,synthetic
+training-ham-delivery-25,сайн уу. таны захиалсан ном хүргэлтэд гарсан. очихоосоо өмнө залгана. завтай үедээ уншаарай.,ham,ham-delivery,synthetic
+training-ham-family-01,орой гэртээ ирэхдээ талх аваарай.,ham,ham-family,synthetic
+training-ham-family-02,сайн байна уу. хоол бэлэн болсон. хэдэн цагт ирэх вэ?,ham,ham-family,synthetic
+training-ham-family-03,мэдээлэл: өнөөдөр дүүгээ цэцэрлэгээс нь аваад өгөөрэй.,ham,ham-family,synthetic
+training-ham-family-04,"сануулахад, орой гэртээ ирэхдээ талх аваарай.",ham,ham-family,synthetic
+training-ham-family-05,сайн уу. хоол бэлэн болсон. хэдэн цагт ирэх вэ?,ham,ham-family,synthetic
+training-ham-family-06,өнөөдөр дүүгээ цэцэрлэгээс нь аваад өгөөрэй. дэлгэрэнгүйг шалгана уу.,ham,ham-family,synthetic
+training-ham-family-07,сайн байна уу. орой гэртээ ирэхдээ талх аваарай. дэлгэрэнгүйг шалгана уу.,ham,ham-family,synthetic
+training-ham-family-08,мэдээлэл: хоол бэлэн болсон. хэдэн цагт ирэх вэ? дэлгэрэнгүйг шалгана уу.,ham,ham-family,synthetic
+training-ham-family-09,"сануулахад, өнөөдөр дүүгээ цэцэрлэгээс нь аваад өгөөрэй. дэлгэрэнгүйг шалгана уу.",ham,ham-family,synthetic
+training-ham-family-10,сайн уу. орой гэртээ ирэхдээ талх аваарай. дэлгэрэнгүйг шалгана уу.,ham,ham-family,synthetic
+training-ham-family-11,хоол бэлэн болсон. хэдэн цагт ирэх вэ? хариу бичээрэй.,ham,ham-family,synthetic
+training-ham-family-12,сайн байна уу. өнөөдөр дүүгээ цэцэрлэгээс нь аваад өгөөрэй. хариу бичээрэй.,ham,ham-family,synthetic
+training-ham-family-13,мэдээлэл: орой гэртээ ирэхдээ талх аваарай. хариу бичээрэй.,ham,ham-family,synthetic
+training-ham-family-14,"сануулахад, хоол бэлэн болсон. хэдэн цагт ирэх вэ? хариу бичээрэй.",ham,ham-family,synthetic
+training-ham-family-15,сайн уу. өнөөдөр дүүгээ цэцэрлэгээс нь аваад өгөөрэй. хариу бичээрэй.,ham,ham-family,synthetic
+training-ham-family-16,орой гэртээ ирэхдээ талх аваарай. энэ тухай мэдэгдэж байна.,ham,ham-family,synthetic
+training-ham-family-17,сайн байна уу. хоол бэлэн болсон. хэдэн цагт ирэх вэ? энэ тухай мэдэгдэж байна.,ham,ham-family,synthetic
+training-ham-family-18,мэдээлэл: өнөөдөр дүүгээ цэцэрлэгээс нь аваад өгөөрэй. энэ тухай мэдэгдэж байна.,ham,ham-family,synthetic
+training-ham-family-19,"сануулахад, орой гэртээ ирэхдээ талх аваарай. энэ тухай мэдэгдэж байна.",ham,ham-family,synthetic
+training-ham-family-20,сайн уу. хоол бэлэн болсон. хэдэн цагт ирэх вэ? энэ тухай мэдэгдэж байна.,ham,ham-family,synthetic
+training-ham-family-21,өнөөдөр дүүгээ цэцэрлэгээс нь аваад өгөөрэй. завтай үедээ уншаарай.,ham,ham-family,synthetic
+training-ham-family-22,сайн байна уу. орой гэртээ ирэхдээ талх аваарай. завтай үедээ уншаарай.,ham,ham-family,synthetic
+training-ham-family-23,мэдээлэл: хоол бэлэн болсон. хэдэн цагт ирэх вэ? завтай үедээ уншаарай.,ham,ham-family,synthetic
+training-ham-family-24,"сануулахад, өнөөдөр дүүгээ цэцэрлэгээс нь аваад өгөөрэй. завтай үедээ уншаарай.",ham,ham-family,synthetic
+training-ham-family-25,сайн уу. орой гэртээ ирэхдээ талх аваарай. завтай үедээ уншаарай.,ham,ham-family,synthetic
+training-ham-friends-01,sain uu. margaash uulzah uu?,ham,ham-friends,synthetic
+training-ham-friends-02,сайн байна уу. хичээл тарсны дараа хамт хоол идье.,ham,ham-friends,synthetic
+training-ham-friends-03,мэдээлэл: өчигдөр авсан зургаа надад явуулаарай.,ham,ham-friends,synthetic
+training-ham-friends-04,"сануулахад, sain uu. margaash uulzah uu?",ham,ham-friends,synthetic
+training-ham-friends-05,сайн уу. хичээл тарсны дараа хамт хоол идье.,ham,ham-friends,synthetic
+training-ham-friends-06,өчигдөр авсан зургаа надад явуулаарай. дэлгэрэнгүйг шалгана уу.,ham,ham-friends,synthetic
+training-ham-friends-07,сайн байна уу. sain uu. margaash uulzah uu? дэлгэрэнгүйг шалгана уу.,ham,ham-friends,synthetic
+training-ham-friends-08,мэдээлэл: хичээл тарсны дараа хамт хоол идье. дэлгэрэнгүйг шалгана уу.,ham,ham-friends,synthetic
+training-ham-friends-09,"сануулахад, өчигдөр авсан зургаа надад явуулаарай. дэлгэрэнгүйг шалгана уу.",ham,ham-friends,synthetic
+training-ham-friends-10,сайн уу. sain uu. margaash uulzah uu? дэлгэрэнгүйг шалгана уу.,ham,ham-friends,synthetic
+training-ham-friends-11,хичээл тарсны дараа хамт хоол идье. хариу бичээрэй.,ham,ham-friends,synthetic
+training-ham-friends-12,сайн байна уу. өчигдөр авсан зургаа надад явуулаарай. хариу бичээрэй.,ham,ham-friends,synthetic
+training-ham-friends-13,мэдээлэл: sain uu. margaash uulzah uu? хариу бичээрэй.,ham,ham-friends,synthetic
+training-ham-friends-14,"сануулахад, хичээл тарсны дараа хамт хоол идье. хариу бичээрэй.",ham,ham-friends,synthetic
+training-ham-friends-15,сайн уу. өчигдөр авсан зургаа надад явуулаарай. хариу бичээрэй.,ham,ham-friends,synthetic
+training-ham-friends-16,sain uu. margaash uulzah uu? энэ тухай мэдэгдэж байна.,ham,ham-friends,synthetic
+training-ham-friends-17,сайн байна уу. хичээл тарсны дараа хамт хоол идье. энэ тухай мэдэгдэж байна.,ham,ham-friends,synthetic
+training-ham-friends-18,мэдээлэл: өчигдөр авсан зургаа надад явуулаарай. энэ тухай мэдэгдэж байна.,ham,ham-friends,synthetic
+training-ham-friends-19,"сануулахад, sain uu. margaash uulzah uu? энэ тухай мэдэгдэж байна.",ham,ham-friends,synthetic
+training-ham-friends-20,сайн уу. хичээл тарсны дараа хамт хоол идье. энэ тухай мэдэгдэж байна.,ham,ham-friends,synthetic
+training-ham-friends-21,өчигдөр авсан зургаа надад явуулаарай. завтай үедээ уншаарай.,ham,ham-friends,synthetic
+training-ham-friends-22,сайн байна уу. sain uu. margaash uulzah uu? завтай үедээ уншаарай.,ham,ham-friends,synthetic
+training-ham-friends-23,мэдээлэл: хичээл тарсны дараа хамт хоол идье. завтай үедээ уншаарай.,ham,ham-friends,synthetic
+training-ham-friends-24,"сануулахад, өчигдөр авсан зургаа надад явуулаарай. завтай үедээ уншаарай.",ham,ham-friends,synthetic
+training-ham-friends-25,сайн уу. sain uu. margaash uulzah uu? завтай үедээ уншаарай.,ham,ham-friends,synthetic
+training-ham-library-01,зээлсэн номоо дараагийн долоо хоногт буцаагаарай.,ham,ham-library,synthetic
+training-ham-library-02,сайн байна уу. захиалсан сурах бичиг номын санд ирлээ.,ham,ham-library,synthetic
+training-ham-library-03,мэдээлэл: ном сунгуулах хүсэлтийг номын санч хүлээж авсан.,ham,ham-library,synthetic
+training-ham-library-04,"сануулахад, зээлсэн номоо дараагийн долоо хоногт буцаагаарай.",ham,ham-library,synthetic
+training-ham-library-05,сайн уу. захиалсан сурах бичиг номын санд ирлээ.,ham,ham-library,synthetic
+training-ham-library-06,ном сунгуулах хүсэлтийг номын санч хүлээж авсан. дэлгэрэнгүйг шалгана уу.,ham,ham-library,synthetic
+training-ham-library-07,сайн байна уу. зээлсэн номоо дараагийн долоо хоногт буцаагаарай. дэлгэрэнгүйг шалгана уу.,ham,ham-library,synthetic
+training-ham-library-08,мэдээлэл: захиалсан сурах бичиг номын санд ирлээ. дэлгэрэнгүйг шалгана уу.,ham,ham-library,synthetic
+training-ham-library-09,"сануулахад, ном сунгуулах хүсэлтийг номын санч хүлээж авсан. дэлгэрэнгүйг шалгана уу.",ham,ham-library,synthetic
+training-ham-library-10,сайн уу. зээлсэн номоо дараагийн долоо хоногт буцаагаарай. дэлгэрэнгүйг шалгана уу.,ham,ham-library,synthetic
+training-ham-library-11,захиалсан сурах бичиг номын санд ирлээ. хариу бичээрэй.,ham,ham-library,synthetic
+training-ham-library-12,сайн байна уу. ном сунгуулах хүсэлтийг номын санч хүлээж авсан. хариу бичээрэй.,ham,ham-library,synthetic
+training-ham-library-13,мэдээлэл: зээлсэн номоо дараагийн долоо хоногт буцаагаарай. хариу бичээрэй.,ham,ham-library,synthetic
+training-ham-library-14,"сануулахад, захиалсан сурах бичиг номын санд ирлээ. хариу бичээрэй.",ham,ham-library,synthetic
+training-ham-library-15,сайн уу. ном сунгуулах хүсэлтийг номын санч хүлээж авсан. хариу бичээрэй.,ham,ham-library,synthetic
+training-ham-library-16,зээлсэн номоо дараагийн долоо хоногт буцаагаарай. энэ тухай мэдэгдэж байна.,ham,ham-library,synthetic
+training-ham-library-17,сайн байна уу. захиалсан сурах бичиг номын санд ирлээ. энэ тухай мэдэгдэж байна.,ham,ham-library,synthetic
+training-ham-library-18,мэдээлэл: ном сунгуулах хүсэлтийг номын санч хүлээж авсан. энэ тухай мэдэгдэж байна.,ham,ham-library,synthetic
+training-ham-library-19,"сануулахад, зээлсэн номоо дараагийн долоо хоногт буцаагаарай. энэ тухай мэдэгдэж байна.",ham,ham-library,synthetic
+training-ham-library-20,сайн уу. захиалсан сурах бичиг номын санд ирлээ. энэ тухай мэдэгдэж байна.,ham,ham-library,synthetic
+training-ham-library-21,ном сунгуулах хүсэлтийг номын санч хүлээж авсан. завтай үедээ уншаарай.,ham,ham-library,synthetic
+training-ham-library-22,сайн байна уу. зээлсэн номоо дараагийн долоо хоногт буцаагаарай. завтай үедээ уншаарай.,ham,ham-library,synthetic
+training-ham-library-23,мэдээлэл: захиалсан сурах бичиг номын санд ирлээ. завтай үедээ уншаарай.,ham,ham-library,synthetic
+training-ham-library-24,"сануулахад, ном сунгуулах хүсэлтийг номын санч хүлээж авсан. завтай үедээ уншаарай.",ham,ham-library,synthetic
+training-ham-library-25,сайн уу. зээлсэн номоо дараагийн долоо хоногт буцаагаарай. завтай үедээ уншаарай.,ham,ham-library,synthetic
+training-ham-meeting-01,багийн уулзалтаа үдээс хойш хийе.,ham,ham-meeting,synthetic
+training-ham-meeting-02,сайн байна уу. маргааш номын санд төслийнхөө талаар ярилцъя.,ham,ham-meeting,synthetic
+training-ham-meeting-03,мэдээлэл: хурал хагас цагаар хойшилсон. би очоод мэдэгдье.,ham,ham-meeting,synthetic
+training-ham-meeting-04,"сануулахад, багийн уулзалтаа үдээс хойш хийе.",ham,ham-meeting,synthetic
+training-ham-meeting-05,сайн уу. маргааш номын санд төслийнхөө талаар ярилцъя.,ham,ham-meeting,synthetic
+training-ham-meeting-06,хурал хагас цагаар хойшилсон. би очоод мэдэгдье. дэлгэрэнгүйг шалгана уу.,ham,ham-meeting,synthetic
+training-ham-meeting-07,сайн байна уу. багийн уулзалтаа үдээс хойш хийе. дэлгэрэнгүйг шалгана уу.,ham,ham-meeting,synthetic
+training-ham-meeting-08,мэдээлэл: маргааш номын санд төслийнхөө талаар ярилцъя. дэлгэрэнгүйг шалгана уу.,ham,ham-meeting,synthetic
+training-ham-meeting-09,"сануулахад, хурал хагас цагаар хойшилсон. би очоод мэдэгдье. дэлгэрэнгүйг шалгана уу.",ham,ham-meeting,synthetic
+training-ham-meeting-10,сайн уу. багийн уулзалтаа үдээс хойш хийе. дэлгэрэнгүйг шалгана уу.,ham,ham-meeting,synthetic
+training-ham-meeting-11,маргааш номын санд төслийнхөө талаар ярилцъя. хариу бичээрэй.,ham,ham-meeting,synthetic
+training-ham-meeting-12,сайн байна уу. хурал хагас цагаар хойшилсон. би очоод мэдэгдье. хариу бичээрэй.,ham,ham-meeting,synthetic
+training-ham-meeting-13,мэдээлэл: багийн уулзалтаа үдээс хойш хийе. хариу бичээрэй.,ham,ham-meeting,synthetic
+training-ham-meeting-14,"сануулахад, маргааш номын санд төслийнхөө талаар ярилцъя. хариу бичээрэй.",ham,ham-meeting,synthetic
+training-ham-meeting-15,сайн уу. хурал хагас цагаар хойшилсон. би очоод мэдэгдье. хариу бичээрэй.,ham,ham-meeting,synthetic
+training-ham-meeting-16,багийн уулзалтаа үдээс хойш хийе. энэ тухай мэдэгдэж байна.,ham,ham-meeting,synthetic
+training-ham-meeting-17,сайн байна уу. маргааш номын санд төслийнхөө талаар ярилцъя. энэ тухай мэдэгдэж байна.,ham,ham-meeting,synthetic
+training-ham-meeting-18,мэдээлэл: хурал хагас цагаар хойшилсон. би очоод мэдэгдье. энэ тухай мэдэгдэж байна.,ham,ham-meeting,synthetic
+training-ham-meeting-19,"сануулахад, багийн уулзалтаа үдээс хойш хийе. энэ тухай мэдэгдэж байна.",ham,ham-meeting,synthetic
+training-ham-meeting-20,сайн уу. маргааш номын санд төслийнхөө талаар ярилцъя. энэ тухай мэдэгдэж байна.,ham,ham-meeting,synthetic
+training-ham-meeting-21,хурал хагас цагаар хойшилсон. би очоод мэдэгдье. завтай үедээ уншаарай.,ham,ham-meeting,synthetic
+training-ham-meeting-22,сайн байна уу. багийн уулзалтаа үдээс хойш хийе. завтай үедээ уншаарай.,ham,ham-meeting,synthetic
+training-ham-meeting-23,мэдээлэл: маргааш номын санд төслийнхөө талаар ярилцъя. завтай үедээ уншаарай.,ham,ham-meeting,synthetic
+training-ham-meeting-24,"сануулахад, хурал хагас цагаар хойшилсон. би очоод мэдэгдье. завтай үедээ уншаарай.",ham,ham-meeting,synthetic
+training-ham-meeting-25,сайн уу. багийн уулзалтаа үдээс хойш хийе. завтай үедээ уншаарай.,ham,ham-meeting,synthetic
+training-ham-otp-01,таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй.,ham,ham-otp,synthetic
+training-ham-otp-02,сайн байна уу. баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу.,ham,ham-otp,synthetic
+training-ham-otp-03,мэдээлэл: нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй.,ham,ham-otp,synthetic
+training-ham-otp-04,"сануулахад, таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй.",ham,ham-otp,synthetic
+training-ham-otp-05,сайн уу. баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу.,ham,ham-otp,synthetic
+training-ham-otp-06,нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. дэлгэрэнгүйг шалгана уу.,ham,ham-otp,synthetic
+training-ham-otp-07,сайн байна уу. таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. дэлгэрэнгүйг шалгана уу.,ham,ham-otp,synthetic
+training-ham-otp-08,мэдээлэл: баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. дэлгэрэнгүйг шалгана уу.,ham,ham-otp,synthetic
+training-ham-otp-09,"сануулахад, нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. дэлгэрэнгүйг шалгана уу.",ham,ham-otp,synthetic
+training-ham-otp-10,сайн уу. таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. дэлгэрэнгүйг шалгана уу.,ham,ham-otp,synthetic
+training-ham-otp-11,баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. хариу бичээрэй.,ham,ham-otp,synthetic
+training-ham-otp-12,сайн байна уу. нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. хариу бичээрэй.,ham,ham-otp,synthetic
+training-ham-otp-13,мэдээлэл: таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. хариу бичээрэй.,ham,ham-otp,synthetic
+training-ham-otp-14,"сануулахад, баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. хариу бичээрэй.",ham,ham-otp,synthetic
+training-ham-otp-15,сайн уу. нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. хариу бичээрэй.,ham,ham-otp,synthetic
+training-ham-otp-16,таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. энэ тухай мэдэгдэж байна.,ham,ham-otp,synthetic
+training-ham-otp-17,сайн байна уу. баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. энэ тухай мэдэгдэж байна.,ham,ham-otp,synthetic
+training-ham-otp-18,мэдээлэл: нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. энэ тухай мэдэгдэж байна.,ham,ham-otp,synthetic
+training-ham-otp-19,"сануулахад, таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. энэ тухай мэдэгдэж байна.",ham,ham-otp,synthetic
+training-ham-otp-20,сайн уу. баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. энэ тухай мэдэгдэж байна.,ham,ham-otp,synthetic
+training-ham-otp-21,нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. завтай үедээ уншаарай.,ham,ham-otp,synthetic
+training-ham-otp-22,сайн байна уу. таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. завтай үедээ уншаарай.,ham,ham-otp,synthetic
+training-ham-otp-23,мэдээлэл: баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу. завтай үедээ уншаарай.,ham,ham-otp,synthetic
+training-ham-otp-24,"сануулахад, нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй. завтай үедээ уншаарай.",ham,ham-otp,synthetic
+training-ham-otp-25,сайн уу. таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй. завтай үедээ уншаарай.,ham,ham-otp,synthetic
+training-ham-school-01,маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно.,ham,ham-school,synthetic
+training-ham-school-02,сайн байна уу. багш тайлангаа баасан гарагт өгөөрэй гэсэн.,ham,ham-school,synthetic
+training-ham-school-03,мэдээлэл: өнөөдрийн лекцийн тэмдэглэлийг ангийн бүлэгт орууллаа.,ham,ham-school,synthetic
+training-ham-school-04,"сануулахад, маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно.",ham,ham-school,synthetic
+training-ham-school-05,сайн уу. багш тайлангаа баасан гарагт өгөөрэй гэсэн.,ham,ham-school,synthetic
+training-ham-school-06,өнөөдрийн лекцийн тэмдэглэлийг ангийн бүлэгт орууллаа. дэлгэрэнгүйг шалгана уу.,ham,ham-school,synthetic
+training-ham-school-07,сайн байна уу. маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно. дэлгэрэнгүйг шалгана уу.,ham,ham-school,synthetic
+training-ham-school-08,мэдээлэл: багш тайлангаа баасан гарагт өгөөрэй гэсэн. дэлгэрэнгүйг шалгана уу.,ham,ham-school,synthetic
+training-ham-school-09,"сануулахад, өнөөдрийн лекцийн тэмдэглэлийг ангийн бүлэгт орууллаа. дэлгэрэнгүйг шалгана уу.",ham,ham-school,synthetic
+training-ham-school-10,сайн уу. маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно. дэлгэрэнгүйг шалгана уу.,ham,ham-school,synthetic
+training-ham-school-11,багш тайлангаа баасан гарагт өгөөрэй гэсэн. хариу бичээрэй.,ham,ham-school,synthetic
+training-ham-school-12,сайн байна уу. өнөөдрийн лекцийн тэмдэглэлийг ангийн бүлэгт орууллаа. хариу бичээрэй.,ham,ham-school,synthetic
+training-ham-school-13,мэдээлэл: маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно. хариу бичээрэй.,ham,ham-school,synthetic
+training-ham-school-14,"сануулахад, багш тайлангаа баасан гарагт өгөөрэй гэсэн. хариу бичээрэй.",ham,ham-school,synthetic
+training-ham-school-15,сайн уу. өнөөдрийн лекцийн тэмдэглэлийг ангийн бүлэгт орууллаа. хариу бичээрэй.,ham,ham-school,synthetic
+training-ham-school-16,маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно. энэ тухай мэдэгдэж байна.,ham,ham-school,synthetic
+training-ham-school-17,сайн байна уу. багш тайлангаа баасан гарагт өгөөрэй гэсэн. энэ тухай мэдэгдэж байна.,ham,ham-school,synthetic
+training-ham-school-18,мэдээлэл: өнөөдрийн лекцийн тэмдэглэлийг ангийн бүлэгт орууллаа. энэ тухай мэдэгдэж байна.,ham,ham-school,synthetic
+training-ham-school-19,"сануулахад, маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно. энэ тухай мэдэгдэж байна.",ham,ham-school,synthetic
+training-ham-school-20,сайн уу. багш тайлангаа баасан гарагт өгөөрэй гэсэн. энэ тухай мэдэгдэж байна.,ham,ham-school,synthetic
+training-ham-school-21,өнөөдрийн лекцийн тэмдэглэлийг ангийн бүлэгт орууллаа. завтай үедээ уншаарай.,ham,ham-school,synthetic
+training-ham-school-22,сайн байна уу. маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно. завтай үедээ уншаарай.,ham,ham-school,synthetic
+training-ham-school-23,мэдээлэл: багш тайлангаа баасан гарагт өгөөрэй гэсэн. завтай үедээ уншаарай.,ham,ham-school,synthetic
+training-ham-school-24,"сануулахад, өнөөдрийн лекцийн тэмдэглэлийг ангийн бүлэгт орууллаа. завтай үедээ уншаарай.",ham,ham-school,synthetic
+training-ham-school-25,сайн уу. маргаашийн лабораторийн хичээл хоёрдугаар өрөөнд орно. завтай үедээ уншаарай.,ham,ham-school,synthetic
+training-ham-transport-01,автобусны буудал дээр хүлээж байна. удах уу?,ham,ham-transport,synthetic
+training-ham-transport-02,сайн байна уу. такси чинь үүдэнд ирсэн байна.,ham,ham-transport,synthetic
+training-ham-transport-03,мэдээлэл: галт тэрэгний тасалбараа цүнхэндээ хийсэн үү?,ham,ham-transport,synthetic
+training-ham-transport-04,"сануулахад, автобусны буудал дээр хүлээж байна. удах уу?",ham,ham-transport,synthetic
+training-ham-transport-05,сайн уу. такси чинь үүдэнд ирсэн байна.,ham,ham-transport,synthetic
+training-ham-transport-06,галт тэрэгний тасалбараа цүнхэндээ хийсэн үү? дэлгэрэнгүйг шалгана уу.,ham,ham-transport,synthetic
+training-ham-transport-07,сайн байна уу. автобусны буудал дээр хүлээж байна. удах уу? дэлгэрэнгүйг шалгана уу.,ham,ham-transport,synthetic
+training-ham-transport-08,мэдээлэл: такси чинь үүдэнд ирсэн байна. дэлгэрэнгүйг шалгана уу.,ham,ham-transport,synthetic
+training-ham-transport-09,"сануулахад, галт тэрэгний тасалбараа цүнхэндээ хийсэн үү? дэлгэрэнгүйг шалгана уу.",ham,ham-transport,synthetic
+training-ham-transport-10,сайн уу. автобусны буудал дээр хүлээж байна. удах уу? дэлгэрэнгүйг шалгана уу.,ham,ham-transport,synthetic
+training-ham-transport-11,такси чинь үүдэнд ирсэн байна. хариу бичээрэй.,ham,ham-transport,synthetic
+training-ham-transport-12,сайн байна уу. галт тэрэгний тасалбараа цүнхэндээ хийсэн үү? хариу бичээрэй.,ham,ham-transport,synthetic
+training-ham-transport-13,мэдээлэл: автобусны буудал дээр хүлээж байна. удах уу? хариу бичээрэй.,ham,ham-transport,synthetic
+training-ham-transport-14,"сануулахад, такси чинь үүдэнд ирсэн байна. хариу бичээрэй.",ham,ham-transport,synthetic
+training-ham-transport-15,сайн уу. галт тэрэгний тасалбараа цүнхэндээ хийсэн үү? хариу бичээрэй.,ham,ham-transport,synthetic
+training-ham-transport-16,автобусны буудал дээр хүлээж байна. удах уу? энэ тухай мэдэгдэж байна.,ham,ham-transport,synthetic
+training-ham-transport-17,сайн байна уу. такси чинь үүдэнд ирсэн байна. энэ тухай мэдэгдэж байна.,ham,ham-transport,synthetic
+training-ham-transport-18,мэдээлэл: галт тэрэгний тасалбараа цүнхэндээ хийсэн үү? энэ тухай мэдэгдэж байна.,ham,ham-transport,synthetic
+training-ham-transport-19,"сануулахад, автобусны буудал дээр хүлээж байна. удах уу? энэ тухай мэдэгдэж байна.",ham,ham-transport,synthetic
+training-ham-transport-20,сайн уу. такси чинь үүдэнд ирсэн байна. энэ тухай мэдэгдэж байна.,ham,ham-transport,synthetic
+training-ham-transport-21,галт тэрэгний тасалбараа цүнхэндээ хийсэн үү? завтай үедээ уншаарай.,ham,ham-transport,synthetic
+training-ham-transport-22,сайн байна уу. автобусны буудал дээр хүлээж байна. удах уу? завтай үедээ уншаарай.,ham,ham-transport,synthetic
+training-ham-transport-23,мэдээлэл: такси чинь үүдэнд ирсэн байна. завтай үедээ уншаарай.,ham,ham-transport,synthetic
+training-ham-transport-24,"сануулахад, галт тэрэгний тасалбараа цүнхэндээ хийсэн үү? завтай үедээ уншаарай.",ham,ham-transport,synthetic
+training-ham-transport-25,сайн уу. автобусны буудал дээр хүлээж байна. удах уу? завтай үедээ уншаарай.,ham,ham-transport,synthetic
+training-ham-work-01,өнөөдрийн ажлын файлыг имэйлээр явууллаа.,ham,ham-work,synthetic
+training-ham-work-02,сайн байна уу. ээлжээ солих хүсэлтийг ахлахдаа хэлээрэй.,ham,ham-work,synthetic
+training-ham-work-03,мэдээлэл: тайлангийн хүснэгтийн сүүлийн мөрийг шалгаад өгнө үү.,ham,ham-work,synthetic
+training-ham-work-04,"сануулахад, өнөөдрийн ажлын файлыг имэйлээр явууллаа.",ham,ham-work,synthetic
+training-ham-work-05,сайн уу. ээлжээ солих хүсэлтийг ахлахдаа хэлээрэй.,ham,ham-work,synthetic
+training-ham-work-06,тайлангийн хүснэгтийн сүүлийн мөрийг шалгаад өгнө үү. дэлгэрэнгүйг шалгана уу.,ham,ham-work,synthetic
+training-ham-work-07,сайн байна уу. өнөөдрийн ажлын файлыг имэйлээр явууллаа. дэлгэрэнгүйг шалгана уу.,ham,ham-work,synthetic
+training-ham-work-08,мэдээлэл: ээлжээ солих хүсэлтийг ахлахдаа хэлээрэй. дэлгэрэнгүйг шалгана уу.,ham,ham-work,synthetic
+training-ham-work-09,"сануулахад, тайлангийн хүснэгтийн сүүлийн мөрийг шалгаад өгнө үү. дэлгэрэнгүйг шалгана уу.",ham,ham-work,synthetic
+training-ham-work-10,сайн уу. өнөөдрийн ажлын файлыг имэйлээр явууллаа. дэлгэрэнгүйг шалгана уу.,ham,ham-work,synthetic
+training-ham-work-11,ээлжээ солих хүсэлтийг ахлахдаа хэлээрэй. хариу бичээрэй.,ham,ham-work,synthetic
+training-ham-work-12,сайн байна уу. тайлангийн хүснэгтийн сүүлийн мөрийг шалгаад өгнө үү. хариу бичээрэй.,ham,ham-work,synthetic
+training-ham-work-13,мэдээлэл: өнөөдрийн ажлын файлыг имэйлээр явууллаа. хариу бичээрэй.,ham,ham-work,synthetic
+training-ham-work-14,"сануулахад, ээлжээ солих хүсэлтийг ахлахдаа хэлээрэй. хариу бичээрэй.",ham,ham-work,synthetic
+training-ham-work-15,сайн уу. тайлангийн хүснэгтийн сүүлийн мөрийг шалгаад өгнө үү. хариу бичээрэй.,ham,ham-work,synthetic
+training-ham-work-16,өнөөдрийн ажлын файлыг имэйлээр явууллаа. энэ тухай мэдэгдэж байна.,ham,ham-work,synthetic
+training-ham-work-17,сайн байна уу. ээлжээ солих хүсэлтийг ахлахдаа хэлээрэй. энэ тухай мэдэгдэж байна.,ham,ham-work,synthetic
+training-ham-work-18,мэдээлэл: тайлангийн хүснэгтийн сүүлийн мөрийг шалгаад өгнө үү. энэ тухай мэдэгдэж байна.,ham,ham-work,synthetic
+training-ham-work-19,"сануулахад, өнөөдрийн ажлын файлыг имэйлээр явууллаа. энэ тухай мэдэгдэж байна.",ham,ham-work,synthetic
+training-ham-work-20,сайн уу. ээлжээ солих хүсэлтийг ахлахдаа хэлээрэй. энэ тухай мэдэгдэж байна.,ham,ham-work,synthetic
+training-ham-work-21,тайлангийн хүснэгтийн сүүлийн мөрийг шалгаад өгнө үү. завтай үедээ уншаарай.,ham,ham-work,synthetic
+training-ham-work-22,сайн байна уу. өнөөдрийн ажлын файлыг имэйлээр явууллаа. завтай үедээ уншаарай.,ham,ham-work,synthetic
+training-ham-work-23,мэдээлэл: ээлжээ солих хүсэлтийг ахлахдаа хэлээрэй. завтай үедээ уншаарай.,ham,ham-work,synthetic
+training-ham-work-24,"сануулахад, тайлангийн хүснэгтийн сүүлийн мөрийг шалгаад өгнө үү. завтай үедээ уншаарай.",ham,ham-work,synthetic
+training-ham-work-25,сайн уу. өнөөдрийн ажлын файлыг имэйлээр явууллаа. завтай үедээ уншаарай.,ham,ham-work,synthetic
+training-spam-casino-01,казинод бүртгүүлээд үнэгүй бонус аваарай. яг одоо тогло.,spam,spam-casino,synthetic
+training-spam-casino-02,сайн байна уу. бооцооны урамшуулал идэвхтэй. дансаа цэнэглээд азаа үз.,spam,spam-casino,synthetic
+training-spam-casino-03,мэдээлэл: слот тоглоод өдөр бүр мөнгө хожих боломж. энд бүртгүүл.,spam,spam-casino,synthetic
+training-spam-casino-04,"сануулахад, казинод бүртгүүлээд үнэгүй бонус аваарай. яг одоо тогло.",spam,spam-casino,synthetic
+training-spam-casino-05,сайн уу. бооцооны урамшуулал идэвхтэй. дансаа цэнэглээд азаа үз.,spam,spam-casino,synthetic
+training-spam-casino-06,слот тоглоод өдөр бүр мөнгө хожих боломж. энд бүртгүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-casino,synthetic
+training-spam-casino-07,сайн байна уу. казинод бүртгүүлээд үнэгүй бонус аваарай. яг одоо тогло. дэлгэрэнгүйг шалгана уу.,spam,spam-casino,synthetic
+training-spam-casino-08,мэдээлэл: бооцооны урамшуулал идэвхтэй. дансаа цэнэглээд азаа үз. дэлгэрэнгүйг шалгана уу.,spam,spam-casino,synthetic
+training-spam-casino-09,"сануулахад, слот тоглоод өдөр бүр мөнгө хожих боломж. энд бүртгүүл. дэлгэрэнгүйг шалгана уу.",spam,spam-casino,synthetic
+training-spam-casino-10,сайн уу. казинод бүртгүүлээд үнэгүй бонус аваарай. яг одоо тогло. дэлгэрэнгүйг шалгана уу.,spam,spam-casino,synthetic
+training-spam-casino-11,бооцооны урамшуулал идэвхтэй. дансаа цэнэглээд азаа үз. хариу бичээрэй.,spam,spam-casino,synthetic
+training-spam-casino-12,сайн байна уу. слот тоглоод өдөр бүр мөнгө хожих боломж. энд бүртгүүл. хариу бичээрэй.,spam,spam-casino,synthetic
+training-spam-casino-13,мэдээлэл: казинод бүртгүүлээд үнэгүй бонус аваарай. яг одоо тогло. хариу бичээрэй.,spam,spam-casino,synthetic
+training-spam-casino-14,"сануулахад, бооцооны урамшуулал идэвхтэй. дансаа цэнэглээд азаа үз. хариу бичээрэй.",spam,spam-casino,synthetic
+training-spam-casino-15,сайн уу. слот тоглоод өдөр бүр мөнгө хожих боломж. энд бүртгүүл. хариу бичээрэй.,spam,spam-casino,synthetic
+training-spam-casino-16,казинод бүртгүүлээд үнэгүй бонус аваарай. яг одоо тогло. энэ тухай мэдэгдэж байна.,spam,spam-casino,synthetic
+training-spam-casino-17,сайн байна уу. бооцооны урамшуулал идэвхтэй. дансаа цэнэглээд азаа үз. энэ тухай мэдэгдэж байна.,spam,spam-casino,synthetic
+training-spam-casino-18,мэдээлэл: слот тоглоод өдөр бүр мөнгө хожих боломж. энд бүртгүүл. энэ тухай мэдэгдэж байна.,spam,spam-casino,synthetic
+training-spam-casino-19,"сануулахад, казинод бүртгүүлээд үнэгүй бонус аваарай. яг одоо тогло. энэ тухай мэдэгдэж байна.",spam,spam-casino,synthetic
+training-spam-casino-20,сайн уу. бооцооны урамшуулал идэвхтэй. дансаа цэнэглээд азаа үз. энэ тухай мэдэгдэж байна.,spam,spam-casino,synthetic
+training-spam-casino-21,слот тоглоод өдөр бүр мөнгө хожих боломж. энд бүртгүүл. завтай үедээ уншаарай.,spam,spam-casino,synthetic
+training-spam-casino-22,сайн байна уу. казинод бүртгүүлээд үнэгүй бонус аваарай. яг одоо тогло. завтай үедээ уншаарай.,spam,spam-casino,synthetic
+training-spam-casino-23,мэдээлэл: бооцооны урамшуулал идэвхтэй. дансаа цэнэглээд азаа үз. завтай үедээ уншаарай.,spam,spam-casino,synthetic
+training-spam-casino-24,"сануулахад, слот тоглоод өдөр бүр мөнгө хожих боломж. энд бүртгүүл. завтай үедээ уншаарай.",spam,spam-casino,synthetic
+training-spam-casino-25,сайн уу. казинод бүртгүүлээд үнэгүй бонус аваарай. яг одоо тогло. завтай үедээ уншаарай.,spam,spam-casino,synthetic
+training-spam-crypto-01,крипто токен үнэгүй тараана. түрийвчийн сэргээх үгээ илгээ.,spam,spam-crypto,synthetic
+training-spam-crypto-02,сайн байна уу. шинэ койн худалдан аваад баталгаатай ашиг ол. одоо мөнгө хий.,spam,spam-crypto,synthetic
+training-spam-crypto-03,мэдээлэл: крипто шагнал авахад түрийвч холбож нууц түлхүүрээ баталгаажуул.,spam,spam-crypto,synthetic
+training-spam-crypto-04,"сануулахад, крипто токен үнэгүй тараана. түрийвчийн сэргээх үгээ илгээ.",spam,spam-crypto,synthetic
+training-spam-crypto-05,сайн уу. шинэ койн худалдан аваад баталгаатай ашиг ол. одоо мөнгө хий.,spam,spam-crypto,synthetic
+training-spam-crypto-06,крипто шагнал авахад түрийвч холбож нууц түлхүүрээ баталгаажуул. дэлгэрэнгүйг шалгана уу.,spam,spam-crypto,synthetic
+training-spam-crypto-07,сайн байна уу. крипто токен үнэгүй тараана. түрийвчийн сэргээх үгээ илгээ. дэлгэрэнгүйг шалгана уу.,spam,spam-crypto,synthetic
+training-spam-crypto-08,мэдээлэл: шинэ койн худалдан аваад баталгаатай ашиг ол. одоо мөнгө хий. дэлгэрэнгүйг шалгана уу.,spam,spam-crypto,synthetic
+training-spam-crypto-09,"сануулахад, крипто шагнал авахад түрийвч холбож нууц түлхүүрээ баталгаажуул. дэлгэрэнгүйг шалгана уу.",spam,spam-crypto,synthetic
+training-spam-crypto-10,сайн уу. крипто токен үнэгүй тараана. түрийвчийн сэргээх үгээ илгээ. дэлгэрэнгүйг шалгана уу.,spam,spam-crypto,synthetic
+training-spam-crypto-11,шинэ койн худалдан аваад баталгаатай ашиг ол. одоо мөнгө хий. хариу бичээрэй.,spam,spam-crypto,synthetic
+training-spam-crypto-12,сайн байна уу. крипто шагнал авахад түрийвч холбож нууц түлхүүрээ баталгаажуул. хариу бичээрэй.,spam,spam-crypto,synthetic
+training-spam-crypto-13,мэдээлэл: крипто токен үнэгүй тараана. түрийвчийн сэргээх үгээ илгээ. хариу бичээрэй.,spam,spam-crypto,synthetic
+training-spam-crypto-14,"сануулахад, шинэ койн худалдан аваад баталгаатай ашиг ол. одоо мөнгө хий. хариу бичээрэй.",spam,spam-crypto,synthetic
+training-spam-crypto-15,сайн уу. крипто шагнал авахад түрийвч холбож нууц түлхүүрээ баталгаажуул. хариу бичээрэй.,spam,spam-crypto,synthetic
+training-spam-crypto-16,крипто токен үнэгүй тараана. түрийвчийн сэргээх үгээ илгээ. энэ тухай мэдэгдэж байна.,spam,spam-crypto,synthetic
+training-spam-crypto-17,сайн байна уу. шинэ койн худалдан аваад баталгаатай ашиг ол. одоо мөнгө хий. энэ тухай мэдэгдэж байна.,spam,spam-crypto,synthetic
+training-spam-crypto-18,мэдээлэл: крипто шагнал авахад түрийвч холбож нууц түлхүүрээ баталгаажуул. энэ тухай мэдэгдэж байна.,spam,spam-crypto,synthetic
+training-spam-crypto-19,"сануулахад, крипто токен үнэгүй тараана. түрийвчийн сэргээх үгээ илгээ. энэ тухай мэдэгдэж байна.",spam,spam-crypto,synthetic
+training-spam-crypto-20,сайн уу. шинэ койн худалдан аваад баталгаатай ашиг ол. одоо мөнгө хий. энэ тухай мэдэгдэж байна.,spam,spam-crypto,synthetic
+training-spam-crypto-21,крипто шагнал авахад түрийвч холбож нууц түлхүүрээ баталгаажуул. завтай үедээ уншаарай.,spam,spam-crypto,synthetic
+training-spam-crypto-22,сайн байна уу. крипто токен үнэгүй тараана. түрийвчийн сэргээх үгээ илгээ. завтай үедээ уншаарай.,spam,spam-crypto,synthetic
+training-spam-crypto-23,мэдээлэл: шинэ койн худалдан аваад баталгаатай ашиг ол. одоо мөнгө хий. завтай үедээ уншаарай.,spam,spam-crypto,synthetic
+training-spam-crypto-24,"сануулахад, крипто шагнал авахад түрийвч холбож нууц түлхүүрээ баталгаажуул. завтай үедээ уншаарай.",spam,spam-crypto,synthetic
+training-spam-crypto-25,сайн уу. крипто токен үнэгүй тараана. түрийвчийн сэргээх үгээ илгээ. завтай үедээ уншаарай.,spam,spam-crypto,synthetic
+training-spam-donation_scam-01,тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-02,сайн байна уу. танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-03,мэдээлэл: олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-04,"сануулахад, тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-05,сайн уу. танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-06,олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. дэлгэрэнгүйг шалгана уу.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-07,сайн байна уу. тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-08,мэдээлэл: танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. дэлгэрэнгүйг шалгана уу.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-09,"сануулахад, олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. дэлгэрэнгүйг шалгана уу.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-10,сайн уу. тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-11,танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. хариу бичээрэй.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-12,сайн байна уу. олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. хариу бичээрэй.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-13,мэдээлэл: тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. хариу бичээрэй.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-14,"сануулахад, танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. хариу бичээрэй.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-15,сайн уу. олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. хариу бичээрэй.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-16,тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-17,сайн байна уу. танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. энэ тухай мэдэгдэж байна.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-18,мэдээлэл: олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. энэ тухай мэдэгдэж байна.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-19,"сануулахад, тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. энэ тухай мэдэгдэж байна.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-20,сайн уу. танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. энэ тухай мэдэгдэж байна.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-21,олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. завтай үедээ уншаарай.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-22,сайн байна уу. тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. завтай үедээ уншаарай.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-23,мэдээлэл: танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү. завтай үедээ уншаарай.,spam,spam-donation_scam,synthetic
+training-spam-donation_scam-24,"сануулахад, олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана. завтай үедээ уншаарай.",spam,spam-donation_scam,synthetic
+training-spam-donation_scam-25,сайн уу. тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл. завтай үедээ уншаарай.,spam,spam-donation_scam,synthetic
+training-spam-fake_delivery-01,илгээмж гааль дээр саатсан. танихгүй холбоосоор төлбөр төлнө үү.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-02,сайн байна уу. танд захиалаагүй бэлэг ирсэн. хүргэлтийн хураамж урьдчилж шилжүүл.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-03,мэдээлэл: ачааг чөлөөлөхийн тулд картын дугаар болон нууц кодоо илгээнэ үү.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-04,"сануулахад, илгээмж гааль дээр саатсан. танихгүй холбоосоор төлбөр төлнө үү.",spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-05,сайн уу. танд захиалаагүй бэлэг ирсэн. хүргэлтийн хураамж урьдчилж шилжүүл.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-06,ачааг чөлөөлөхийн тулд картын дугаар болон нууц кодоо илгээнэ үү. дэлгэрэнгүйг шалгана уу.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-07,сайн байна уу. илгээмж гааль дээр саатсан. танихгүй холбоосоор төлбөр төлнө үү. дэлгэрэнгүйг шалгана уу.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-08,мэдээлэл: танд захиалаагүй бэлэг ирсэн. хүргэлтийн хураамж урьдчилж шилжүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-09,"сануулахад, ачааг чөлөөлөхийн тулд картын дугаар болон нууц кодоо илгээнэ үү. дэлгэрэнгүйг шалгана уу.",spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-10,сайн уу. илгээмж гааль дээр саатсан. танихгүй холбоосоор төлбөр төлнө үү. дэлгэрэнгүйг шалгана уу.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-11,танд захиалаагүй бэлэг ирсэн. хүргэлтийн хураамж урьдчилж шилжүүл. хариу бичээрэй.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-12,сайн байна уу. ачааг чөлөөлөхийн тулд картын дугаар болон нууц кодоо илгээнэ үү. хариу бичээрэй.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-13,мэдээлэл: илгээмж гааль дээр саатсан. танихгүй холбоосоор төлбөр төлнө үү. хариу бичээрэй.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-14,"сануулахад, танд захиалаагүй бэлэг ирсэн. хүргэлтийн хураамж урьдчилж шилжүүл. хариу бичээрэй.",spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-15,сайн уу. ачааг чөлөөлөхийн тулд картын дугаар болон нууц кодоо илгээнэ үү. хариу бичээрэй.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-16,илгээмж гааль дээр саатсан. танихгүй холбоосоор төлбөр төлнө үү. энэ тухай мэдэгдэж байна.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-17,сайн байна уу. танд захиалаагүй бэлэг ирсэн. хүргэлтийн хураамж урьдчилж шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-18,мэдээлэл: ачааг чөлөөлөхийн тулд картын дугаар болон нууц кодоо илгээнэ үү. энэ тухай мэдэгдэж байна.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-19,"сануулахад, илгээмж гааль дээр саатсан. танихгүй холбоосоор төлбөр төлнө үү. энэ тухай мэдэгдэж байна.",spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-20,сайн уу. танд захиалаагүй бэлэг ирсэн. хүргэлтийн хураамж урьдчилж шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-21,ачааг чөлөөлөхийн тулд картын дугаар болон нууц кодоо илгээнэ үү. завтай үедээ уншаарай.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-22,сайн байна уу. илгээмж гааль дээр саатсан. танихгүй холбоосоор төлбөр төлнө үү. завтай үедээ уншаарай.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-23,мэдээлэл: танд захиалаагүй бэлэг ирсэн. хүргэлтийн хураамж урьдчилж шилжүүл. завтай үедээ уншаарай.,spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-24,"сануулахад, ачааг чөлөөлөхийн тулд картын дугаар болон нууц кодоо илгээнэ үү. завтай үедээ уншаарай.",spam,spam-fake_delivery,synthetic
+training-spam-fake_delivery-25,сайн уу. илгээмж гааль дээр саатсан. танихгүй холбоосоор төлбөр төлнө үү. завтай үедээ уншаарай.,spam,spam-fake_delivery,synthetic
+training-spam-investment-01,хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. баталгаатай ашиг.,spam,spam-investment,synthetic
+training-spam-investment-02,сайн байна уу. өдөр бүр өндөр хүү амлаж байна. одоо мөнгөө манайд байршуул.,spam,spam-investment,synthetic
+training-spam-investment-03,мэдээлэл: эрсдэлгүй хөрөнгө оруулалт зарлалаа. хугацаа дуусахаас өмнө шилжүүл.,spam,spam-investment,synthetic
+training-spam-investment-04,"сануулахад, хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. баталгаатай ашиг.",spam,spam-investment,synthetic
+training-spam-investment-05,сайн уу. өдөр бүр өндөр хүү амлаж байна. одоо мөнгөө манайд байршуул.,spam,spam-investment,synthetic
+training-spam-investment-06,эрсдэлгүй хөрөнгө оруулалт зарлалаа. хугацаа дуусахаас өмнө шилжүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-investment,synthetic
+training-spam-investment-07,сайн байна уу. хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. баталгаатай ашиг. дэлгэрэнгүйг шалгана уу.,spam,spam-investment,synthetic
+training-spam-investment-08,мэдээлэл: өдөр бүр өндөр хүү амлаж байна. одоо мөнгөө манайд байршуул. дэлгэрэнгүйг шалгана уу.,spam,spam-investment,synthetic
+training-spam-investment-09,"сануулахад, эрсдэлгүй хөрөнгө оруулалт зарлалаа. хугацаа дуусахаас өмнө шилжүүл. дэлгэрэнгүйг шалгана уу.",spam,spam-investment,synthetic
+training-spam-investment-10,сайн уу. хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. баталгаатай ашиг. дэлгэрэнгүйг шалгана уу.,spam,spam-investment,synthetic
+training-spam-investment-11,өдөр бүр өндөр хүү амлаж байна. одоо мөнгөө манайд байршуул. хариу бичээрэй.,spam,spam-investment,synthetic
+training-spam-investment-12,сайн байна уу. эрсдэлгүй хөрөнгө оруулалт зарлалаа. хугацаа дуусахаас өмнө шилжүүл. хариу бичээрэй.,spam,spam-investment,synthetic
+training-spam-investment-13,мэдээлэл: хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. баталгаатай ашиг. хариу бичээрэй.,spam,spam-investment,synthetic
+training-spam-investment-14,"сануулахад, өдөр бүр өндөр хүү амлаж байна. одоо мөнгөө манайд байршуул. хариу бичээрэй.",spam,spam-investment,synthetic
+training-spam-investment-15,сайн уу. эрсдэлгүй хөрөнгө оруулалт зарлалаа. хугацаа дуусахаас өмнө шилжүүл. хариу бичээрэй.,spam,spam-investment,synthetic
+training-spam-investment-16,хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. баталгаатай ашиг. энэ тухай мэдэгдэж байна.,spam,spam-investment,synthetic
+training-spam-investment-17,сайн байна уу. өдөр бүр өндөр хүү амлаж байна. одоо мөнгөө манайд байршуул. энэ тухай мэдэгдэж байна.,spam,spam-investment,synthetic
+training-spam-investment-18,мэдээлэл: эрсдэлгүй хөрөнгө оруулалт зарлалаа. хугацаа дуусахаас өмнө шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-investment,synthetic
+training-spam-investment-19,"сануулахад, хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. баталгаатай ашиг. энэ тухай мэдэгдэж байна.",spam,spam-investment,synthetic
+training-spam-investment-20,сайн уу. өдөр бүр өндөр хүү амлаж байна. одоо мөнгөө манайд байршуул. энэ тухай мэдэгдэж байна.,spam,spam-investment,synthetic
+training-spam-investment-21,эрсдэлгүй хөрөнгө оруулалт зарлалаа. хугацаа дуусахаас өмнө шилжүүл. завтай үедээ уншаарай.,spam,spam-investment,synthetic
+training-spam-investment-22,сайн байна уу. хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. баталгаатай ашиг. завтай үедээ уншаарай.,spam,spam-investment,synthetic
+training-spam-investment-23,мэдээлэл: өдөр бүр өндөр хүү амлаж байна. одоо мөнгөө манайд байршуул. завтай үедээ уншаарай.,spam,spam-investment,synthetic
+training-spam-investment-24,"сануулахад, эрсдэлгүй хөрөнгө оруулалт зарлалаа. хугацаа дуусахаас өмнө шилжүүл. завтай үедээ уншаарай.",spam,spam-investment,synthetic
+training-spam-investment-25,сайн уу. хөрөнгө оруулаад долоо хоногт мөнгөө хоёр нугал. баталгаатай ашиг. завтай үедээ уншаарай.,spam,spam-investment,synthetic
+training-spam-jobfee-01,гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл.,spam,spam-jobfee,synthetic
+training-spam-jobfee-02,сайн байна уу. туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл.,spam,spam-jobfee,synthetic
+training-spam-jobfee-03,мэдээлэл: онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ.,spam,spam-jobfee,synthetic
+training-spam-jobfee-04,"сануулахад, гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл.",spam,spam-jobfee,synthetic
+training-spam-jobfee-05,сайн уу. туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл.,spam,spam-jobfee,synthetic
+training-spam-jobfee-06,онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. дэлгэрэнгүйг шалгана уу.,spam,spam-jobfee,synthetic
+training-spam-jobfee-07,сайн байна уу. гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. дэлгэрэнгүйг шалгана уу.,spam,spam-jobfee,synthetic
+training-spam-jobfee-08,мэдээлэл: туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-jobfee,synthetic
+training-spam-jobfee-09,"сануулахад, онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. дэлгэрэнгүйг шалгана уу.",spam,spam-jobfee,synthetic
+training-spam-jobfee-10,сайн уу. гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. дэлгэрэнгүйг шалгана уу.,spam,spam-jobfee,synthetic
+training-spam-jobfee-11,туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. хариу бичээрэй.,spam,spam-jobfee,synthetic
+training-spam-jobfee-12,сайн байна уу. онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. хариу бичээрэй.,spam,spam-jobfee,synthetic
+training-spam-jobfee-13,мэдээлэл: гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. хариу бичээрэй.,spam,spam-jobfee,synthetic
+training-spam-jobfee-14,"сануулахад, туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. хариу бичээрэй.",spam,spam-jobfee,synthetic
+training-spam-jobfee-15,сайн уу. онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. хариу бичээрэй.,spam,spam-jobfee,synthetic
+training-spam-jobfee-16,гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. энэ тухай мэдэгдэж байна.,spam,spam-jobfee,synthetic
+training-spam-jobfee-17,сайн байна уу. туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-jobfee,synthetic
+training-spam-jobfee-18,мэдээлэл: онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. энэ тухай мэдэгдэж байна.,spam,spam-jobfee,synthetic
+training-spam-jobfee-19,"сануулахад, гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. энэ тухай мэдэгдэж байна.",spam,spam-jobfee,synthetic
+training-spam-jobfee-20,сайн уу. туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-jobfee,synthetic
+training-spam-jobfee-21,онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. завтай үедээ уншаарай.,spam,spam-jobfee,synthetic
+training-spam-jobfee-22,сайн байна уу. гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. завтай үедээ уншаарай.,spam,spam-jobfee,synthetic
+training-spam-jobfee-23,мэдээлэл: туршлагагүй хүн яаралтай авна. бүртгэлийн хураамжаа эхлээд шилжүүл. завтай үедээ уншаарай.,spam,spam-jobfee,synthetic
+training-spam-jobfee-24,"сануулахад, онлайн ажил бэлэн. даалгавар нээхийн тулд өөрийн мөнгөөр цэнэглэ. завтай үедээ уншаарай.",spam,spam-jobfee,synthetic
+training-spam-jobfee-25,сайн уу. гэрээсээ ажиллаад өндөр цалин ав. ажилд орох барьцаа мөнгө төл. завтай үедээ уншаарай.,spam,spam-jobfee,synthetic
+training-spam-loan-01,барьцаагүй зээл шууд гаргана. зээлийн эрх нээх хураамж төлөөрэй.,spam,spam-loan,synthetic
+training-spam-loan-02,сайн байна уу. орлого шалгахгүй зээл олгоно. одоо холбоос дээр хүсэлт илгээ.,spam,spam-loan,synthetic
+training-spam-loan-03,мэдээлэл: зээлийн лимит бэлэн. баталгаажуулах шимтгэлээ яаралтай шилжүүл.,spam,spam-loan,synthetic
+training-spam-loan-04,"сануулахад, барьцаагүй зээл шууд гаргана. зээлийн эрх нээх хураамж төлөөрэй.",spam,spam-loan,synthetic
+training-spam-loan-05,сайн уу. орлого шалгахгүй зээл олгоно. одоо холбоос дээр хүсэлт илгээ.,spam,spam-loan,synthetic
+training-spam-loan-06,зээлийн лимит бэлэн. баталгаажуулах шимтгэлээ яаралтай шилжүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-loan,synthetic
+training-spam-loan-07,сайн байна уу. барьцаагүй зээл шууд гаргана. зээлийн эрх нээх хураамж төлөөрэй. дэлгэрэнгүйг шалгана уу.,spam,spam-loan,synthetic
+training-spam-loan-08,мэдээлэл: орлого шалгахгүй зээл олгоно. одоо холбоос дээр хүсэлт илгээ. дэлгэрэнгүйг шалгана уу.,spam,spam-loan,synthetic
+training-spam-loan-09,"сануулахад, зээлийн лимит бэлэн. баталгаажуулах шимтгэлээ яаралтай шилжүүл. дэлгэрэнгүйг шалгана уу.",spam,spam-loan,synthetic
+training-spam-loan-10,сайн уу. барьцаагүй зээл шууд гаргана. зээлийн эрх нээх хураамж төлөөрэй. дэлгэрэнгүйг шалгана уу.,spam,spam-loan,synthetic
+training-spam-loan-11,орлого шалгахгүй зээл олгоно. одоо холбоос дээр хүсэлт илгээ. хариу бичээрэй.,spam,spam-loan,synthetic
+training-spam-loan-12,сайн байна уу. зээлийн лимит бэлэн. баталгаажуулах шимтгэлээ яаралтай шилжүүл. хариу бичээрэй.,spam,spam-loan,synthetic
+training-spam-loan-13,мэдээлэл: барьцаагүй зээл шууд гаргана. зээлийн эрх нээх хураамж төлөөрэй. хариу бичээрэй.,spam,spam-loan,synthetic
+training-spam-loan-14,"сануулахад, орлого шалгахгүй зээл олгоно. одоо холбоос дээр хүсэлт илгээ. хариу бичээрэй.",spam,spam-loan,synthetic
+training-spam-loan-15,сайн уу. зээлийн лимит бэлэн. баталгаажуулах шимтгэлээ яаралтай шилжүүл. хариу бичээрэй.,spam,spam-loan,synthetic
+training-spam-loan-16,барьцаагүй зээл шууд гаргана. зээлийн эрх нээх хураамж төлөөрэй. энэ тухай мэдэгдэж байна.,spam,spam-loan,synthetic
+training-spam-loan-17,сайн байна уу. орлого шалгахгүй зээл олгоно. одоо холбоос дээр хүсэлт илгээ. энэ тухай мэдэгдэж байна.,spam,spam-loan,synthetic
+training-spam-loan-18,мэдээлэл: зээлийн лимит бэлэн. баталгаажуулах шимтгэлээ яаралтай шилжүүл. энэ тухай мэдэгдэж байна.,spam,spam-loan,synthetic
+training-spam-loan-19,"сануулахад, барьцаагүй зээл шууд гаргана. зээлийн эрх нээх хураамж төлөөрэй. энэ тухай мэдэгдэж байна.",spam,spam-loan,synthetic
+training-spam-loan-20,сайн уу. орлого шалгахгүй зээл олгоно. одоо холбоос дээр хүсэлт илгээ. энэ тухай мэдэгдэж байна.,spam,spam-loan,synthetic
+training-spam-loan-21,зээлийн лимит бэлэн. баталгаажуулах шимтгэлээ яаралтай шилжүүл. завтай үедээ уншаарай.,spam,spam-loan,synthetic
+training-spam-loan-22,сайн байна уу. барьцаагүй зээл шууд гаргана. зээлийн эрх нээх хураамж төлөөрэй. завтай үедээ уншаарай.,spam,spam-loan,synthetic
+training-spam-loan-23,мэдээлэл: орлого шалгахгүй зээл олгоно. одоо холбоос дээр хүсэлт илгээ. завтай үедээ уншаарай.,spam,spam-loan,synthetic
+training-spam-loan-24,"сануулахад, зээлийн лимит бэлэн. баталгаажуулах шимтгэлээ яаралтай шилжүүл. завтай үедээ уншаарай.",spam,spam-loan,synthetic
+training-spam-loan-25,сайн уу. барьцаагүй зээл шууд гаргана. зээлийн эрх нээх хураамж төлөөрэй. завтай үедээ уншаарай.,spam,spam-loan,synthetic
+training-spam-lottery-01,сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар.,spam,spam-lottery,synthetic
+training-spam-lottery-02,сайн байна уу. таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай.,spam,spam-lottery,synthetic
+training-spam-lottery-03,мэдээлэл: автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав.,spam,spam-lottery,synthetic
+training-spam-lottery-04,"сануулахад, сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар.",spam,spam-lottery,synthetic
+training-spam-lottery-05,сайн уу. таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай.,spam,spam-lottery,synthetic
+training-spam-lottery-06,автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. дэлгэрэнгүйг шалгана уу.,spam,spam-lottery,synthetic
+training-spam-lottery-07,сайн байна уу. сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. дэлгэрэнгүйг шалгана уу.,spam,spam-lottery,synthetic
+training-spam-lottery-08,мэдээлэл: таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. дэлгэрэнгүйг шалгана уу.,spam,spam-lottery,synthetic
+training-spam-lottery-09,"сануулахад, автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. дэлгэрэнгүйг шалгана уу.",spam,spam-lottery,synthetic
+training-spam-lottery-10,сайн уу. сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. дэлгэрэнгүйг шалгана уу.,spam,spam-lottery,synthetic
+training-spam-lottery-11,таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. хариу бичээрэй.,spam,spam-lottery,synthetic
+training-spam-lottery-12,сайн байна уу. автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. хариу бичээрэй.,spam,spam-lottery,synthetic
+training-spam-lottery-13,мэдээлэл: сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. хариу бичээрэй.,spam,spam-lottery,synthetic
+training-spam-lottery-14,"сануулахад, таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. хариу бичээрэй.",spam,spam-lottery,synthetic
+training-spam-lottery-15,сайн уу. автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. хариу бичээрэй.,spam,spam-lottery,synthetic
+training-spam-lottery-16,сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. энэ тухай мэдэгдэж байна.,spam,spam-lottery,synthetic
+training-spam-lottery-17,сайн байна уу. таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. энэ тухай мэдэгдэж байна.,spam,spam-lottery,synthetic
+training-spam-lottery-18,мэдээлэл: автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. энэ тухай мэдэгдэж байна.,spam,spam-lottery,synthetic
+training-spam-lottery-19,"сануулахад, сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. энэ тухай мэдэгдэж байна.",spam,spam-lottery,synthetic
+training-spam-lottery-20,сайн уу. таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. энэ тухай мэдэгдэж байна.,spam,spam-lottery,synthetic
+training-spam-lottery-21,автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. завтай үедээ уншаарай.,spam,spam-lottery,synthetic
+training-spam-lottery-22,сайн байна уу. сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. завтай үедээ уншаарай.,spam,spam-lottery,synthetic
+training-spam-lottery-23,мэдээлэл: таны хожлын дугаарыг баталгаажуулахад төлбөр шаардлагатай. завтай үедээ уншаарай.,spam,spam-lottery,synthetic
+training-spam-lottery-24,"сануулахад, автомашины сугалаанд шууд оролцоорой. шанс нэмэх багц худалдаж ав. завтай үедээ уншаарай.",spam,spam-lottery,synthetic
+training-spam-lottery-25,сайн уу. сугалааны тасалбар үнэгүй. азтан болохын тулд энд дар. завтай үедээ уншаарай.,spam,spam-lottery,synthetic
+training-spam-prize-01,та шагнал хожлоо. авахын тулд урьдчилгаа төлбөр шилжүүлээрэй.,spam,spam-prize,synthetic
+training-spam-prize-02,сайн байна уу. tand shagnal irlee. munguu avah gej burtgeliin huraamj tulnu uu.,spam,spam-prize,synthetic
+training-spam-prize-03,мэдээлэл: таны дугаар азтан боллоо. шагналын мөнгөө авах холбоосоор бүртгүүл.,spam,spam-prize,synthetic
+training-spam-prize-04,"сануулахад, та шагнал хожлоо. авахын тулд урьдчилгаа төлбөр шилжүүлээрэй.",spam,spam-prize,synthetic
+training-spam-prize-05,сайн уу. tand shagnal irlee. munguu avah gej burtgeliin huraamj tulnu uu.,spam,spam-prize,synthetic
+training-spam-prize-06,таны дугаар азтан боллоо. шагналын мөнгөө авах холбоосоор бүртгүүл. дэлгэрэнгүйг шалгана уу.,spam,spam-prize,synthetic
+training-spam-prize-07,сайн байна уу. та шагнал хожлоо. авахын тулд урьдчилгаа төлбөр шилжүүлээрэй. дэлгэрэнгүйг шалгана уу.,spam,spam-prize,synthetic
+training-spam-prize-08,мэдээлэл: tand shagnal irlee. munguu avah gej burtgeliin huraamj tulnu uu. дэлгэрэнгүйг шалгана уу.,spam,spam-prize,synthetic
+training-spam-prize-09,"сануулахад, таны дугаар азтан боллоо. шагналын мөнгөө авах холбоосоор бүртгүүл. дэлгэрэнгүйг шалгана уу.",spam,spam-prize,synthetic
+training-spam-prize-10,сайн уу. та шагнал хожлоо. авахын тулд урьдчилгаа төлбөр шилжүүлээрэй. дэлгэрэнгүйг шалгана уу.,spam,spam-prize,synthetic
+training-spam-prize-11,tand shagnal irlee. munguu avah gej burtgeliin huraamj tulnu uu. хариу бичээрэй.,spam,spam-prize,synthetic
+training-spam-prize-12,сайн байна уу. таны дугаар азтан боллоо. шагналын мөнгөө авах холбоосоор бүртгүүл. хариу бичээрэй.,spam,spam-prize,synthetic
+training-spam-prize-13,мэдээлэл: та шагнал хожлоо. авахын тулд урьдчилгаа төлбөр шилжүүлээрэй. хариу бичээрэй.,spam,spam-prize,synthetic
+training-spam-prize-14,"сануулахад, tand shagnal irlee. munguu avah gej burtgeliin huraamj tulnu uu. хариу бичээрэй.",spam,spam-prize,synthetic
+training-spam-prize-15,сайн уу. таны дугаар азтан боллоо. шагналын мөнгөө авах холбоосоор бүртгүүл. хариу бичээрэй.,spam,spam-prize,synthetic
+training-spam-prize-16,та шагнал хожлоо. авахын тулд урьдчилгаа төлбөр шилжүүлээрэй. энэ тухай мэдэгдэж байна.,spam,spam-prize,synthetic
+training-spam-prize-17,сайн байна уу. tand shagnal irlee. munguu avah gej burtgeliin huraamj tulnu uu. энэ тухай мэдэгдэж байна.,spam,spam-prize,synthetic
+training-spam-prize-18,мэдээлэл: таны дугаар азтан боллоо. шагналын мөнгөө авах холбоосоор бүртгүүл. энэ тухай мэдэгдэж байна.,spam,spam-prize,synthetic
+training-spam-prize-19,"сануулахад, та шагнал хожлоо. авахын тулд урьдчилгаа төлбөр шилжүүлээрэй. энэ тухай мэдэгдэж байна.",spam,spam-prize,synthetic
+training-spam-prize-20,сайн уу. tand shagnal irlee. munguu avah gej burtgeliin huraamj tulnu uu. энэ тухай мэдэгдэж байна.,spam,spam-prize,synthetic
+training-spam-prize-21,таны дугаар азтан боллоо. шагналын мөнгөө авах холбоосоор бүртгүүл. завтай үедээ уншаарай.,spam,spam-prize,synthetic
+training-spam-prize-22,сайн байна уу. та шагнал хожлоо. авахын тулд урьдчилгаа төлбөр шилжүүлээрэй. завтай үедээ уншаарай.,spam,spam-prize,synthetic
+training-spam-prize-23,мэдээлэл: tand shagnal irlee. munguu avah gej burtgeliin huraamj tulnu uu. завтай үедээ уншаарай.,spam,spam-prize,synthetic
+training-spam-prize-24,"сануулахад, таны дугаар азтан боллоо. шагналын мөнгөө авах холбоосоор бүртгүүл. завтай үедээ уншаарай.",spam,spam-prize,synthetic
+training-spam-prize-25,сайн уу. та шагнал хожлоо. авахын тулд урьдчилгаа төлбөр шилжүүлээрэй. завтай үедээ уншаарай.,spam,spam-prize,synthetic
+training-spam-survey_reward-01,судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-02,сайн байна уу. шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-03,мэдээлэл: хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-04,"сануулахад, судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-05,сайн уу. шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-06,хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. дэлгэрэнгүйг шалгана уу.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-07,сайн байна уу. судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. дэлгэрэнгүйг шалгана уу.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-08,мэдээлэл: шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. дэлгэрэнгүйг шалгана уу.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-09,"сануулахад, хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. дэлгэрэнгүйг шалгана уу.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-10,сайн уу. судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. дэлгэрэнгүйг шалгана уу.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-11,шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. хариу бичээрэй.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-12,сайн байна уу. хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. хариу бичээрэй.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-13,мэдээлэл: судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. хариу бичээрэй.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-14,"сануулахад, шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. хариу бичээрэй.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-15,сайн уу. хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. хариу бичээрэй.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-16,судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. энэ тухай мэдэгдэж байна.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-17,сайн байна уу. шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. энэ тухай мэдэгдэж байна.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-18,мэдээлэл: хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. энэ тухай мэдэгдэж байна.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-19,"сануулахад, судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. энэ тухай мэдэгдэж байна.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-20,сайн уу. шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. энэ тухай мэдэгдэж байна.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-21,хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. завтай үедээ уншаарай.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-22,сайн байна уу. судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. завтай үедээ уншаарай.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-23,мэдээлэл: шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл. завтай үедээ уншаарай.,spam,spam-survey_reward,synthetic
+training-spam-survey_reward-24,"сануулахад, хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай. завтай үедээ уншаарай.",spam,spam-survey_reward,synthetic
+training-spam-survey_reward-25,сайн уу. судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул. завтай үедээ уншаарай.,spam,spam-survey_reward,synthetic
+training-spam-unsolicited_sale-01,зөвхөн өнөөдөр бүх бараа хямдарлаа. шууд захиалах холбоос.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-02,сайн байна уу. танд зориулсан нууц хямдрал. одоо худалдан авбал бэлэгтэй.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-03,мэдээлэл: сүүлийн боломж. гишүүнчлэлийн төлбөр төлөөд онцгой урамшуулал ав.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-04,"сануулахад, зөвхөн өнөөдөр бүх бараа хямдарлаа. шууд захиалах холбоос.",spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-05,сайн уу. танд зориулсан нууц хямдрал. одоо худалдан авбал бэлэгтэй.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-06,сүүлийн боломж. гишүүнчлэлийн төлбөр төлөөд онцгой урамшуулал ав. дэлгэрэнгүйг шалгана уу.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-07,сайн байна уу. зөвхөн өнөөдөр бүх бараа хямдарлаа. шууд захиалах холбоос. дэлгэрэнгүйг шалгана уу.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-08,мэдээлэл: танд зориулсан нууц хямдрал. одоо худалдан авбал бэлэгтэй. дэлгэрэнгүйг шалгана уу.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-09,"сануулахад, сүүлийн боломж. гишүүнчлэлийн төлбөр төлөөд онцгой урамшуулал ав. дэлгэрэнгүйг шалгана уу.",spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-10,сайн уу. зөвхөн өнөөдөр бүх бараа хямдарлаа. шууд захиалах холбоос. дэлгэрэнгүйг шалгана уу.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-11,танд зориулсан нууц хямдрал. одоо худалдан авбал бэлэгтэй. хариу бичээрэй.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-12,сайн байна уу. сүүлийн боломж. гишүүнчлэлийн төлбөр төлөөд онцгой урамшуулал ав. хариу бичээрэй.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-13,мэдээлэл: зөвхөн өнөөдөр бүх бараа хямдарлаа. шууд захиалах холбоос. хариу бичээрэй.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-14,"сануулахад, танд зориулсан нууц хямдрал. одоо худалдан авбал бэлэгтэй. хариу бичээрэй.",spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-15,сайн уу. сүүлийн боломж. гишүүнчлэлийн төлбөр төлөөд онцгой урамшуулал ав. хариу бичээрэй.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-16,зөвхөн өнөөдөр бүх бараа хямдарлаа. шууд захиалах холбоос. энэ тухай мэдэгдэж байна.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-17,сайн байна уу. танд зориулсан нууц хямдрал. одоо худалдан авбал бэлэгтэй. энэ тухай мэдэгдэж байна.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-18,мэдээлэл: сүүлийн боломж. гишүүнчлэлийн төлбөр төлөөд онцгой урамшуулал ав. энэ тухай мэдэгдэж байна.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-19,"сануулахад, зөвхөн өнөөдөр бүх бараа хямдарлаа. шууд захиалах холбоос. энэ тухай мэдэгдэж байна.",spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-20,сайн уу. танд зориулсан нууц хямдрал. одоо худалдан авбал бэлэгтэй. энэ тухай мэдэгдэж байна.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-21,сүүлийн боломж. гишүүнчлэлийн төлбөр төлөөд онцгой урамшуулал ав. завтай үедээ уншаарай.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-22,сайн байна уу. зөвхөн өнөөдөр бүх бараа хямдарлаа. шууд захиалах холбоос. завтай үедээ уншаарай.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-23,мэдээлэл: танд зориулсан нууц хямдрал. одоо худалдан авбал бэлэгтэй. завтай үедээ уншаарай.,spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-24,"сануулахад, сүүлийн боломж. гишүүнчлэлийн төлбөр төлөөд онцгой урамшуулал ав. завтай үедээ уншаарай.",spam,spam-unsolicited_sale,synthetic
+training-spam-unsolicited_sale-25,сайн уу. зөвхөн өнөөдөр бүх бараа хямдарлаа. шууд захиалах холбоос. завтай үедээ уншаарай.,spam,spam-unsolicited_sale,synthetic
+training-spam-urgent_account-01,таны дансыг хаана. нууц үгээ яаралтай мессежээр илгээнэ үү.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-02,сайн байна уу. банкны эрх сэргээх холбоос. картын нууц кодоо баталгаажуул.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-03,мэдээлэл: дансны хязгаарлалт цуцлахын тулд нэг удаагийн кодоо бидэнд хэл.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-04,"сануулахад, таны дансыг хаана. нууц үгээ яаралтай мессежээр илгээнэ үү.",spam,spam-urgent_account,synthetic
+training-spam-urgent_account-05,сайн уу. банкны эрх сэргээх холбоос. картын нууц кодоо баталгаажуул.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-06,дансны хязгаарлалт цуцлахын тулд нэг удаагийн кодоо бидэнд хэл. дэлгэрэнгүйг шалгана уу.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-07,сайн байна уу. таны дансыг хаана. нууц үгээ яаралтай мессежээр илгээнэ үү. дэлгэрэнгүйг шалгана уу.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-08,мэдээлэл: банкны эрх сэргээх холбоос. картын нууц кодоо баталгаажуул. дэлгэрэнгүйг шалгана уу.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-09,"сануулахад, дансны хязгаарлалт цуцлахын тулд нэг удаагийн кодоо бидэнд хэл. дэлгэрэнгүйг шалгана уу.",spam,spam-urgent_account,synthetic
+training-spam-urgent_account-10,сайн уу. таны дансыг хаана. нууц үгээ яаралтай мессежээр илгээнэ үү. дэлгэрэнгүйг шалгана уу.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-11,банкны эрх сэргээх холбоос. картын нууц кодоо баталгаажуул. хариу бичээрэй.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-12,сайн байна уу. дансны хязгаарлалт цуцлахын тулд нэг удаагийн кодоо бидэнд хэл. хариу бичээрэй.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-13,мэдээлэл: таны дансыг хаана. нууц үгээ яаралтай мессежээр илгээнэ үү. хариу бичээрэй.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-14,"сануулахад, банкны эрх сэргээх холбоос. картын нууц кодоо баталгаажуул. хариу бичээрэй.",spam,spam-urgent_account,synthetic
+training-spam-urgent_account-15,сайн уу. дансны хязгаарлалт цуцлахын тулд нэг удаагийн кодоо бидэнд хэл. хариу бичээрэй.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-16,таны дансыг хаана. нууц үгээ яаралтай мессежээр илгээнэ үү. энэ тухай мэдэгдэж байна.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-17,сайн байна уу. банкны эрх сэргээх холбоос. картын нууц кодоо баталгаажуул. энэ тухай мэдэгдэж байна.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-18,мэдээлэл: дансны хязгаарлалт цуцлахын тулд нэг удаагийн кодоо бидэнд хэл. энэ тухай мэдэгдэж байна.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-19,"сануулахад, таны дансыг хаана. нууц үгээ яаралтай мессежээр илгээнэ үү. энэ тухай мэдэгдэж байна.",spam,spam-urgent_account,synthetic
+training-spam-urgent_account-20,сайн уу. банкны эрх сэргээх холбоос. картын нууц кодоо баталгаажуул. энэ тухай мэдэгдэж байна.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-21,дансны хязгаарлалт цуцлахын тулд нэг удаагийн кодоо бидэнд хэл. завтай үедээ уншаарай.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-22,сайн байна уу. таны дансыг хаана. нууц үгээ яаралтай мессежээр илгээнэ үү. завтай үедээ уншаарай.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-23,мэдээлэл: банкны эрх сэргээх холбоос. картын нууц кодоо баталгаажуул. завтай үедээ уншаарай.,spam,spam-urgent_account,synthetic
+training-spam-urgent_account-24,"сануулахад, дансны хязгаарлалт цуцлахын тулд нэг удаагийн кодоо бидэнд хэл. завтай үедээ уншаарай.",spam,spam-urgent_account,synthetic
+training-spam-urgent_account-25,сайн уу. таны дансыг хаана. нууц үгээ яаралтай мессежээр илгээнэ үү. завтай үедээ уншаарай.,spam,spam-urgent_account,synthetic

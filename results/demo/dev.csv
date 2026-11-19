@@ -1,0 +1,13 @@
+﻿id,text,label,group_id,provenance
+demo-ham-class_reminder-1,програмынхаа кодыг репозиторид оруулахаа мартав.,ham,ham-class_reminder,synthetic
+demo-ham-class_reminder-2,төслийн саналыг хамт уншаад алдааг нь засъя.,ham,ham-class_reminder,synthetic
+demo-ham-class_reminder-3,дараагийн семинарт naive bayes-ийн томьёог тайлбарлана.,ham,ham-class_reminder,synthetic
+demo-ham-otp-1,таны нэвтрэх код <number> . кодоо бусдад бүү хэлээрэй.,ham,ham-otp,synthetic
+demo-ham-otp-2,баталгаажуулах дугаар <number> . та хүсэлт гаргаагүй бол ашиглахгүй орхино уу.,ham,ham-otp,synthetic
+demo-ham-otp-3,нэг удаагийн код <number> . банкны ажилтан ч код асуухгүй.,ham,ham-otp,synthetic
+demo-spam-donation_scam-1,тусламжийн мөнгө авах эрх нээгдлээ. шимтгэлээ урьдчилж шилжүүл.,spam,spam-donation_scam,synthetic
+demo-spam-donation_scam-2,танд тэтгэлэг олгосон. бүртгэл батлахын тулд мөнгө төлнө үү.,spam,spam-donation_scam,synthetic
+demo-spam-donation_scam-3,олон улсын сангаас бэлэг ирлээ. шилжүүлгийн зардлыг та даана.,spam,spam-donation_scam,synthetic
+demo-spam-survey_reward-1,судалгаа бөглөөд их хэмжээний мөнгө ав. картын мэдээллээ оруул.,spam,spam-survey_reward,synthetic
+demo-spam-survey_reward-2,шагналтай санал асуулгад сонгогдлоо. баталгааны төлбөрөө төл.,spam,spam-survey_reward,synthetic
+demo-spam-survey_reward-3,хэдхэн асуулт хариулаад утас хож. урьдчилгаа хураамж шаардлагатай.,spam,spam-survey_reward,synthetic

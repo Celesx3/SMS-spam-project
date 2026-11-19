@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/*.local.json
+results/reproduction/
+data/private/
+data/real_*.csv
+!data/real_sms_template.csv
+results/private*/
+results/real*/
