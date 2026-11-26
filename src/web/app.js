@@ -27,6 +27,20 @@ function buttons() {
   el('message-form').querySelectorAll('input, textarea, button').forEach(input => input.disabled = busy || state?.provenance === 'synthetic');
 }
 
+function formatPercent(value) {
+  return `${(value * 100).toFixed(1)}%`;
+}
+
+function formatMetrics(name, result) {
+  return `${name} · ${result.n} SMS · Accuracy ${formatPercent(result.accuracy)} · Precision ${formatPercent(result.precision)} · Recall ${formatPercent(result.recall)} · F1 ${formatPercent(result.f1)}`;
+}
+
+function showPrediction(element, name, label) {
+  element.textContent = `${name} · ${label === 'spam' ? 'Спам (spam)' : 'Энгийн (ham)'}`;
+  element.classList.toggle('spam', label === 'spam');
+  element.classList.toggle('ham', label === 'ham');
+}
+
 async function refresh() {
   state = await request('/api/state?dataset='+encodeURIComponent(dataset));
   csrf = state.token;
@@ -44,8 +58,11 @@ async function refresh() {
     (state.needs_retrain ? ' · Шинэ өгөгдөл нэмэгдсэн. Дахин сургана уу.' : '') : 'Загвар хараахан сураагүй.';
   el('evaluation').hidden = !model?.evaluation;
   if(model?.evaluation) {
-    const m = model.evaluation.test;
-    el('metrics').textContent = `Test: ${m.n} SMS · Accuracy ${(m.accuracy*100).toFixed(1)}% · Precision ${(m.precision*100).toFixed(1)}% · Recall ${(m.recall*100).toFixed(1)}% · F1 ${(m.f1*100).toFixed(1)}%`;
+    el('metrics').textContent = formatMetrics('Multinomial Naive Bayes', model.evaluation.test);
+    const ruleMetrics = model.evaluation.rule_based_test;
+    el('rule-metrics').textContent = ruleMetrics
+      ? formatMetrics('Дүрэмд суурилсан шүүгч', ruleMetrics)
+      : 'Хоёр аргын үнэлгээг харахын тулд «Дахин сургах» дарна уу.';
   }
   const tbody = el('messages');
   tbody.replaceChildren();
@@ -90,8 +107,25 @@ el('predict-form').addEventListener('submit', event => {
   event.preventDefault();
   action(async () => {
     const data = await request('/api/predict',{text:el('predict-text').value});
-    el('prediction').textContent = data.result.label==='spam' ? 'Спам (spam)' : 'Энгийн (ham)';
-    el('prediction').className = data.result.label;
+    showPrediction(el('prediction'), 'Multinomial Naive Bayes', data.result.label);
+    const probabilities = data.result.model_probabilities_uncalibrated;
+    el('prediction-detail').textContent = probabilities
+      ? `Загварын магадлал · Спам ${formatPercent(probabilities.spam)} · Энгийн ${formatPercent(probabilities.ham)}`
+      : 'Магадлал харахын тулд серверээ дахин асаана уу.';
+    const rule = data.result.rule_based;
+    if (rule) {
+      showPrediction(el('rule-prediction'), 'Дүрэмд суурилсан шүүгч', rule.label);
+      const matched = rule.matched_conditions;
+      const total = rule.total_conditions;
+      el('rule-match').textContent = total > 0
+        ? `Дүрмийн нөхцөл таарсан · ${formatPercent(matched / total)} (${matched}/${total})`
+        : '';
+      el('rule-explanation').textContent = rule.reason;
+    } else {
+      el('rule-prediction').textContent = '';
+      el('rule-match').textContent = '';
+      el('rule-explanation').textContent = 'Дүрмийн үр дүнг харахын тулд серверээ дахин асаана уу.';
+    }
   });
 });
 el('refresh').addEventListener('click',()=>action(async()=>{}));

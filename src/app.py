@@ -5,6 +5,7 @@ import csv
 import json
 from pathlib import Path
 from src.algorithms.naive_bayes import NaiveBayes
+from src.algorithms import rule_based
 from src.data import prepare, read_csv, write_csv, split_groups
 from src.metrics import evaluate
 
@@ -72,16 +73,20 @@ def _experiment(rows, splits, cleaning, output, seed, origin):
     # Сонголт зөвхөн dev хэмжүүрээр, alpha бага утгаар тэнцлийг шийднэ.
     best = max(candidates, key=lambda x: (x[0], x[1], -x[2]))
     model = best[3]
+    actual = [r['label'] for r in test]
     predicted = [model.predict(r['text']) for r in test]
-    test_metrics = evaluate([r['label'] for r in test], predicted)
+    rule_predictions = [rule_based.classify(r['text']) for r in test]
+    test_metrics = evaluate(actual, predicted)
+    rule_metrics = evaluate(actual, [result['label'] for result in rule_predictions])
     majority = sorted(Counter(r['label'] for r in train).items(), key=lambda x: (-x[1], x[0]))[0][0]
-    baseline = evaluate([r['label'] for r in test], [majority]*len(test))
+    baseline = evaluate(actual, [majority]*len(test))
     report = {'provenance': origin, 'seed': seed, 'cleaning': cleaning,
         'warning': 'Зохиомол жишээн дээрх туршилт. Бодит SMS-ийн гүйцэтгэл биш.' if origin == 'synthetic' else 'Зөвхөн энэ бодит өгөгдлийн хуваарилалтад хамаарна.',
         'split_counts': {k: dict(Counter(r['label'] for r in v)) for k, v in splits.items()},
         'split_unit': 'group_id, label stratified; approximate 70/15/15',
         'dev_candidates': [{'alpha': x[2], **x[4]} for x in candidates],
-        'selected_alpha': best[2], 'test': test_metrics, 'majority_baseline': baseline}
+        'selected_alpha': best[2], 'test': test_metrics, 'rule_based_test': rule_metrics,
+        'majority_baseline': baseline}
     write_json(output / 'metrics.json', report)
     model.save(output / 'model.json')
     with (output / 'predictions.csv').open('w', encoding='utf-8-sig', newline='') as stream:
@@ -89,6 +94,13 @@ def _experiment(rows, splits, cleaning, output, seed, origin):
         writer.writeheader()
         writer.writerows({'id': row['id'], 'actual': row['label'], 'predicted': pred,
                           'correct': row['label'] == pred} for row, pred in zip(test, predicted))
+    with (output / 'comparison.csv').open('w', encoding='utf-8-sig', newline='') as stream:
+        writer = csv.writer(stream)
+        writer.writerow(['id', 'actual', 'naive_bayes', 'rule_based', 'matched_rule'])
+        writer.writerows(
+            (row['id'], row['label'], nb, rule['label'], rule['rule'])
+            for row, nb, rule in zip(test, predicted, rule_predictions)
+        )
     label = 'SYNTHETIC DEMO' if origin == 'synthetic' else 'REAL DATASET'
     chart(output / 'dev_f1.svg', [(f'alpha = {x[2]}', x[4]['f1']) for x in candidates], f'{label}: development F1')
     chart(output / 'test_metrics.svg', [(k, test_metrics[k]) for k in ('accuracy', 'precision', 'recall', 'f1')], f'{label}: selected model test metrics')
@@ -113,11 +125,12 @@ def main():
     prepare_p.add_argument('--input', type=Path, required=True)
     prepare_p.add_argument('--output', type=Path, required=True)
     experiment = sub.add_parser('experiment', help='Тохируулга ба шалгах туршилт')
-    experiment.add_argument('--input', type=Path, default=ROOT/'data/demo_sms.csv')
-    experiment.add_argument('--output', type=Path, default=ROOT/'results/demo')
+    experiment.add_argument('--input', type=Path, default=ROOT/'data/training_sms_600.csv')
+    experiment.add_argument('--output', type=Path, default=ROOT/'results/reproduction')
     experiment.add_argument('--seed', type=int, default=42)
     experiment.add_argument('--reviewed-real', action='store_true', help='Хүн хянасан real CSV, тусдаа үр дүнгийн хавтас ашиглана')
     predict = sub.add_parser('predict', help='SMS ангилах')
+    predict.add_argument('--method', choices=('naive-bayes', 'rule-based'), default='naive-bayes')
     predict.add_argument('--model', type=Path, default=ROOT/'results/demo/model.json')
     predict.add_argument('--text', required=True)
     args = parser.parse_args()
@@ -127,11 +140,15 @@ def main():
             write_csv(args.output, rows)
             print(json.dumps(report, ensure_ascii=False, indent=2))
         elif args.command == 'experiment':
-            if args.reviewed_real and args.output.resolve() == (ROOT/'results/demo').resolve():
+            if args.reviewed_real and args.output.resolve() in {
+                (ROOT/'results/demo').resolve(), (ROOT/'results/reproduction').resolve()
+            }:
                 raise ValueError('Бодит туршилтад --output results/private-real гэх мэт тусдаа хавтас заана')
             fn = run_real_experiment if args.reviewed_real else run_experiment
             report = fn(args.input, args.output, args.seed)
             print(json.dumps(report, ensure_ascii=False, indent=2))
+        elif args.method == 'rule-based':
+            print(json.dumps(rule_based.classify(args.text), ensure_ascii=False, indent=2))
         else:
             model = NaiveBayes.load(args.model)
             print(json.dumps({'label': model.predict(args.text), 'scores': model.scores(args.text),

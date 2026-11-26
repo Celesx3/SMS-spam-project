@@ -9,9 +9,11 @@ from urllib.error import HTTPError
 from collections import Counter
 import shutil
 from src.data import read_csv, split_groups
-from src.generate_training_data import generate
+from src.generate_training_data import ARCHIVED_DEMO, generate
 from src.interface import InterfaceStore
 from src.webapp import make_server
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
 class InterfaceTests(unittest.TestCase):
@@ -59,10 +61,9 @@ class InterfaceTests(unittest.TestCase):
 
     def test_evaluation_and_all_data_model_are_distinct(self):
         """Тусдаа test үнэлгээ, бүх өгөгдлөөр сурсан загвар хоёрыг ялгана."""
-        source = Path(__file__).resolve().parents[1]/'data/demo_sms.csv'
         # Зөвхөн энэ түр тестийн сан дотор real горимын тооцоог шалгана.
         # Эдгээр зохиомол fixture нь хэрэглэгчийн бодит CSV-д хэзээ ч орохгүй.
-        for row in read_csv(source):
+        for row in read_csv(PROJECT_ROOT/ARCHIVED_DEMO):
             self.store.add(row['text'], row['label'], row['group_id'], True)
         result = self.store.train()
         self.assertEqual(result['n'], 72)
@@ -82,9 +83,7 @@ class InterfaceTests(unittest.TestCase):
     def test_training_dataset_balance_and_no_group_leakage(self):
         """600 жишээ тэнцвэртэй, synthetic, бүлгүүд хэсэг хооронд давхцахгүй."""
         root = Path(self.temp.name)
-        (root/'data').mkdir()
-        shutil.copy(Path(__file__).resolve().parents[1]/'data/demo_sms.csv', root/'data/demo_sms.csv')
-        generate(root)
+        generate(root, source=PROJECT_ROOT/ARCHIVED_DEMO)
         rows = read_csv(root/'data/training_sms_600.csv')
         self.assertEqual(len(rows), 600)
         self.assertEqual(Counter(r['label'] for r in rows), {'ham': 300, 'spam': 300})
@@ -99,8 +98,7 @@ class InterfaceTests(unittest.TestCase):
         """Сургалтын жишээ болон real өгөгдөл, загварыг холихгүй."""
         root = Path(self.temp.name)
         (root/'data').mkdir()
-        shutil.copy(Path(__file__).resolve().parents[1]/'data/demo_sms.csv', root/'data/demo_sms.csv')
-        generate(root)
+        shutil.copy(PROJECT_ROOT/'data/training_sms_600.csv', root/'data/training_sms_600.csv')
         self.store.add('Өглөө уулзъя', 'ham', '', True)
         original = self.store.csv.read_bytes()
         synthetic = InterfaceStore(root, 'synthetic')
@@ -146,15 +144,29 @@ class HttpTests(unittest.TestCase):
             with urlopen(req) as r: return json.load(r)
         with self.assertRaises(HTTPError) as error:
             post('/api/train', {}, 'https://example.com')
+        error.exception.close()
         self.assertEqual(error.exception.code, 403)
         for label, text in [('ham', 'маргааш уулзъя'), ('spam', 'шагнал мөнгө төл')]:
             post('/api/messages', {'text': text, 'label': label, 'reviewed': True})
         self.assertEqual(post('/api/train', {})['result']['n'], 2)
-        self.assertEqual(post('/api/predict', {'text': 'шагнал мөнгө'})['result']['label'], 'spam')
+        prediction = post('/api/predict', {
+            'text': 'Шагнал мөнгө авахын тулд урьдчилгаа хураамж төл.'
+        })['result']
+        self.assertEqual(prediction['label'], 'spam')
+        probabilities = prediction['model_probabilities_uncalibrated']
+        self.assertAlmostEqual(sum(probabilities.values()), 1.0)
+        self.assertGreater(probabilities['spam'], probabilities['ham'])
+        self.assertEqual(prediction['rule_based']['label'], 'spam')
+        self.assertEqual(prediction['rule_based']['rule'], 'advance_fee')
         with urlopen(self.url+'/api/state?dataset=synthetic') as r:
             synthetic = json.load(r)
         self.assertEqual(synthetic['provenance'], 'synthetic')
         self.assertEqual(synthetic['total'], 0)
-        with self.assertRaises(HTTPError):
+        with self.assertRaises(HTTPError) as error:
             post('/api/messages', {'dataset': 'synthetic', 'text': 'шинэ', 'label': 'ham', 'reviewed': True})
-        with self.assertRaises(HTTPError): urlopen(self.url+'/data/private/real_sms.csv')
+        error.exception.close()
+        self.assertEqual(error.exception.code, 400)
+        with self.assertRaises(HTTPError) as error:
+            urlopen(self.url+'/data/private/real_sms.csv')
+        error.exception.close()
+        self.assertEqual(error.exception.code, 404)

@@ -8,6 +8,7 @@ from pathlib import Path
 import threading
 from uuid import uuid4
 from src.algorithms.naive_bayes import NaiveBayes
+from src.algorithms import rule_based
 from src.app import run_real_experiment, run_experiment
 from src.data import prepare, read_csv, write_csv
 from src.models.text import clean_text, fingerprint
@@ -116,7 +117,7 @@ class InterfaceStore:
             return manifest
 
     def predict(self, text):
-        """Сонгосон өгөгдлийн идэвхтэй загвараар таамаглана."""
+        """Идэвхтэй загвар болон дүрмээр нэг SMS-ийг ангилна."""
         if not isinstance(text, str) or not fingerprint(text) or len(text) > 4000:
             raise ValueError('Шалгах SMS оруулна уу')
         with self.lock:
@@ -125,5 +126,10 @@ class InterfaceStore:
                 raise ValueError('Эхлээд сонгосон өгөгдлөөр загвар сургана уу')
             info = json.loads(manifest.read_text(encoding='utf-8'))
             model = NaiveBayes.load(self.runs/info['run_id']/'model.json')
-            return {'label': model.predict(text), 'trained_on': model.provenance,
-                    'model_messages': info['n']}
+            return {
+                'label': model.predict(text),
+                'model_probabilities_uncalibrated': model.probabilities(text),
+                'trained_on': model.provenance,
+                'model_messages': info['n'],
+                'rule_based': rule_based.classify(text),
+            }

@@ -16,9 +16,32 @@
 </form></section>
 <div>
 <section class="panel"><h2>2. Загвараа сургах</h2><div class="stats"><div><strong id="total">0</strong><span>нийт SMS</span></div><div><strong id="ham-count">0</strong><span>энгийн</span></div><div><strong id="spam-count">0</strong><span>спам</span></div></div>
-<p id="readiness" class="muted"></p><button id="train" disabled>Дахин сургах</button><p id="model-state" class="hint">Загвар хараахан сураагүй.</p><div id="evaluation" hidden><h3>Хуваасан өгөгдлийн туршилт</h3><p id="metrics"></p><p class="hint">Энэ үнэлгээ нь тусдаа train/dev/test туршилтын үр дүн. Интерфэйсийн загвар дараа нь бүх хадгалсан SMS-ээр сурдаг. Хэмжүүр нь тэр загварыг шууд үнэлсэн дүн биш.</p></div>
+<p id="readiness" class="muted"></p>
+<button id="train" disabled>Дахин сургах</button>
+<p id="model-state" class="hint">Загвар хараахан сураагүй.</p>
+<div id="evaluation" hidden>
+  <h3>Хуваасан өгөгдлийн туршилт</h3>
+  <p id="metrics"></p>
+  <p id="rule-metrics"></p>
+  <p class="hint">Хоёр аргыг ижил test хэсгээр үнэлнэ. Интерфэйсэд ашиглах Naive Bayes загварыг үнэлгээний дараа бүх хадгалсан SMS-ээр сургадаг.</p>
+</div>
 </section>
-<section class="panel"><h2>3. SMS шалгах</h2><form id="predict-form"><label for="predict-text">Шалгах текст</label><textarea id="predict-text" name="text" rows="3" maxlength="4000" required></textarea><button id="predict-button" class="secondary" disabled>Ангилах</button></form><p id="prediction" aria-live="polite"></p><p class="hint">Шалгасан текстийг өгөгдөлд автоматаар нэмэхгүй.</p></section>
+<section class="panel">
+  <h2>3. SMS шалгах</h2>
+  <form id="predict-form">
+    <label for="predict-text">Шалгах текст</label>
+    <textarea id="predict-text" name="text" rows="3" maxlength="4000" required></textarea>
+    <button id="predict-button" class="secondary" disabled>Хоёр аргаар ангилах</button>
+  </form>
+  <div aria-live="polite">
+    <p id="prediction" class="prediction-label"></p>
+    <p id="prediction-detail" class="hint"></p>
+    <p id="rule-prediction" class="prediction-label"></p>
+    <p id="rule-match" class="hint"></p>
+    <p id="rule-explanation" class="hint"></p>
+  </div>
+  <p class="hint">Шалгасан текстийг өгөгдөлд автоматаар нэмэхгүй.</p>
+</section>
 </div></div>
 <section class="panel"><div class="section-head"><h2>Сүүлд нэмсэн мессежүүд</h2><button id="refresh" class="plain">Шинэчлэх</button></div><p class="muted">Сүүлийн 30 мессежийг харуулна. Өмнөх мессежүүд CSV файлд хадгалагдана.</p><div class="table-wrap"><table><thead><tr><th>Ангилал</th><th>Цэвэрлэсэн текст</th><th>Бүлэг</th></tr></thead><tbody id="messages"></tbody></table></div></section>
 <footer id="storage">Файлууд энэ компьютерт хадгалагдана.</footer>

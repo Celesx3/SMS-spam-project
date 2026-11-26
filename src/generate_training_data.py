@@ -3,12 +3,17 @@ from collections import defaultdict, Counter
 from pathlib import Path
 from src.data import read_csv, write_csv, prepare
 
+ARCHIVED_DEMO = Path('results/demo/cleaned.csv')
 
-def generate(root):
+
+def generate(root, source=None):
     """Бүлэг бүрийн 25 хувилбарыг synthetic гаралтай хадгална."""
     root = Path(root)
+    if source is None:
+        demo = root/'data/demo_sms.csv'
+        source = demo if demo.is_file() else root/ARCHIVED_DEMO
     groups = defaultdict(list)
-    for row in read_csv(root/'data/demo_sms.csv'):
+    for row in read_csv(source):
         if row['provenance'] != 'synthetic':
             raise ValueError('Эх жишээ зөвхөн synthetic байх ёстой')
         groups[(row['label'], row['group_id'])].append(row['text'])
